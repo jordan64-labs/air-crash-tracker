@@ -1,0 +1,2117 @@
+[
+  {
+    "saison": 1,
+    "numero": 1,
+    "titre_fr": "La porte de l'enfer",
+    "titre_en": "Unlocking Disaster / Ripped from the Sky",
+    "vol": "Vol United Airlines 811",
+    "date": "24 février 1989",
+    "appareil": "Boeing 747-100"
+  },
+  {
+    "saison": 1,
+    "numero": 2,
+    "titre_fr": "Rafale fatale (FR) / Course contre la tempête (QC)",
+    "titre_en": "Racing the Storm / Fatal Landing",
+    "vol": "Vol American Airlines 1420",
+    "date": "1 juin 1999",
+    "appareil": "McDonnell Douglas MD-82"
+  },
+  {
+    "saison": 1,
+    "numero": 3,
+    "titre_fr": "Feu à bord (FR) / incendie à bord (QC)",
+    "titre_en": "Fire on Board / Fire in the Sky",
+    "vol": "Vol Swissair 111",
+    "date": "2 septembre 1998",
+    "appareil": "McDonnell Douglas MD-11"
+  },
+  {
+    "saison": 1,
+    "numero": 4,
+    "titre_fr": "L'oiseau aveugle (FR) / Aveuglement fatal (QC)",
+    "titre_en": "Flying Blind",
+    "vol": "Vol AeroPerú 603",
+    "date": "2 octobre 1996",
+    "appareil": "Boeing 757-200"
+  },
+  {
+    "saison": 1,
+    "numero": 5,
+    "titre_fr": "Plongeon mortel (FR) / Économie fatale (QC)",
+    "titre_en": "Cutting Corners / Fatal Error",
+    "vol": "Vol Alaska Airlines 261",
+    "date": "31 janvier 2000",
+    "appareil": "McDonnell Douglas MD-83"
+  },
+  {
+    "saison": 1,
+    "numero": 6,
+    "titre_fr": "Du bout des ailes",
+    "titre_en": "Flying On Empty",
+    "vol": "Vol Air Transat 236",
+    "date": "24 août 2001",
+    "appareil": "Airbus A330-200"
+  },
+  {
+    "saison": 2,
+    "numero": 1,
+    "titre_fr": "Y a-t-il un copilote...? / Une erreur de taille",
+    "titre_en": "Blow Out / Ripped from the Cockpit",
+    "vol": "Vol British Airways 5390",
+    "date": "10 juin 1990",
+    "appareil": "BAC 1-11"
+  },
+  {
+    "saison": 2,
+    "numero": 2,
+    "titre_fr": "L'oiseau blessé",
+    "titre_en": "A Wounded Bird / One Wing Flight",
+    "vol": "Vol Atlantic Southeast Airlines 529",
+    "date": "21 août 1995",
+    "appareil": "Embraer EMB 120"
+  },
+  {
+    "saison": 2,
+    "numero": 3,
+    "titre_fr": "Détournement / Terreur au sol",
+    "titre_en": "The Killing Machine / Hijacked / Hijack Rescue",
+    "vol": "Prise d'otages du vol Air France 8969",
+    "date": "24, 25 et 26 décembre 1994",
+    "appareil": "Airbus A300B2-1C"
+  },
+  {
+    "saison": 2,
+    "numero": 4,
+    "titre_fr": "Collision en vol (FR) / Croisement mortel (QC)",
+    "titre_en": "Deadly Crossroads / Mid-Air Collision / A Father's Revenge",
+    "vol": "Collision aérienne d'Überlingen (Vol Bashkirian Airlines 2937 et vol DHL 611)",
+    "date": "1 juillet 2002",
+    "appareil": "Tupolev Tu-154M / Boeing 757-200PF"
+  },
+  {
+    "saison": 2,
+    "numero": 5,
+    "titre_fr": "Crash en montagne / Direct pour Cali",
+    "titre_en": "Lost! / Crash on the Mountain",
+    "vol": "Vol American Airlines 965",
+    "date": "20 décembre 1995",
+    "appareil": "Boeing 757-200"
+  },
+  {
+    "saison": 2,
+    "numero": 6,
+    "titre_fr": "Fatale attente / Porté disparu à New York (FR) / Délai mortel (QC)",
+    "titre_en": "Missing Over New York / Deadly Delay",
+    "vol": "Vol Avianca 052",
+    "date": "25 janvier 1990",
+    "appareil": "Boeing 707-320B"
+  },
+  {
+    "saison": 3,
+    "numero": 1,
+    "titre_fr": "Courant d'air (FR) / La vie ne tient qu'à un fil (QC)",
+    "titre_en": "Hanging By A Thread",
+    "vol": "Vol Aloha Airlines 243",
+    "date": "28 avril 1988",
+    "appareil": "Boeing 737-200"
+  },
+  {
+    "saison": 3,
+    "numero": 2,
+    "titre_fr": "Le tir aux pigeons (FR) / Attaque à Bagdad (QC)",
+    "titre_en": "Attack Over Baghdad",
+    "vol": "Attaque du vol DHL en 2003 à Bagdad",
+    "date": "22 novembre 2003",
+    "appareil": "Airbus A300B4-200F"
+  },
+  {
+    "saison": 3,
+    "numero": 3,
+    "titre_fr": "Hors de contrôle (FR) / Vol incontrôlable (QC)",
+    "titre_en": "Out Of Control",
+    "vol": "Vol Japan Airlines 123",
+    "date": "12 août 1985",
+    "appareil": "Boeing 747 SR"
+  },
+  {
+    "saison": 3,
+    "numero": 4,
+    "titre_fr": "Attaque en plein ciel (FR) / Un combat sanglant (QC)",
+    "titre_en": "Fight for Your Life / Suicide Attack",
+    "vol": "Vol Federal Express 705",
+    "date": "7 avril 1994",
+    "appareil": "McDonnell Douglas DC-10-30F"
+  },
+  {
+    "saison": 3,
+    "numero": 5,
+    "titre_fr": "Bombe à bord",
+    "titre_en": "Bomb On Board",
+    "vol": "Vol Philippine Airlines 434",
+    "date": "11 décembre 1994",
+    "appareil": "Boeing 747-200B"
+  },
+  {
+    "saison": 3,
+    "numero": 6,
+    "titre_fr": "Erreur sur la cible (FR) / Erreur d'identité (QC)",
+    "titre_en": "Mistaken Identity",
+    "vol": "Vol Iran Air 655",
+    "date": "3 juillet 1988",
+    "appareil": "Airbus A300B2-200"
+  },
+  {
+    "saison": 3,
+    "numero": 7,
+    "titre_fr": "Hélicoptère en chute libre (FR) / Un hélicoptère à la mer (QC)",
+    "titre_en": "Helicopter Down",
+    "vol": "Vol Bristow Helicopters 56C",
+    "date": "19 janvier 1995",
+    "appareil": "Aérospatiale AS332 Super Puma"
+  },
+  {
+    "saison": 3,
+    "numero": 8,
+    "titre_fr": "Les secrets de la boîte noire / Suicide en plein vol (FR) / Un accident suspect (QC)",
+    "titre_en": "Death and Denial / EgyptAir 990",
+    "vol": "Vol EgyptAir 990",
+    "date": "31 octobre 1999",
+    "appareil": "Boeing 767-300ER"
+  },
+  {
+    "saison": 3,
+    "numero": 9,
+    "titre_fr": "Le train fou (FR) / Déraillement explosif (QC)",
+    "titre_en": "Runaway Train / Unstoppable Train",
+    "vol": "Catastrophe ferroviaire de San Bernardino (en)",
+    "date": "12 mai 1989",
+    "appareil": "Locomotive EMD SD40T-2 en tête."
+  },
+  {
+    "saison": 3,
+    "numero": 10,
+    "titre_fr": "Un enfant dans le cockpit (FR) / Un enfant aux commandes (QC)",
+    "titre_en": "Kid In The Cockpit",
+    "vol": "Vol Aeroflot 593",
+    "date": "23 mars 1994",
+    "appareil": "Airbus A310-300"
+  },
+  {
+    "saison": 3,
+    "numero": 11,
+    "titre_fr": "Les naufragés du Samina (FR) / Naufrage en mer Égée (QC)",
+    "titre_en": "Collision Course / Greek Ferry Disaster / Express Samina",
+    "vol": "Naufrage du Express Samina",
+    "date": "26 septembre 2000",
+    "appareil": "Ferry Express Samina"
+  },
+  {
+    "saison": 3,
+    "numero": 12,
+    "titre_fr": "Deux trains, une voie : l'issue fatale (FR) / Collision frontale (QC)",
+    "titre_en": "Head-On Collision / Train Collision / Impact on the Rails",
+    "vol": "Collision ferroviaire de Hinton (en)",
+    "date": "8 février 1986",
+    "appareil": "Locomotive EMD FP7 en tête. Locomotive EMD GP38-2W en tête."
+  },
+  {
+    "saison": 3,
+    "numero": 13,
+    "titre_fr": "Prise d'otages au-dessus de l'océan (FR) / Amerrissage forcé (QC)",
+    "titre_en": "Ocean Landing / African Hijack",
+    "vol": "Vol Ethiopian Airlines 961",
+    "date": "23 novembre 1996",
+    "appareil": "Boeing 767-200ER"
+  },
+  {
+    "saison": 4,
+    "numero": 1,
+    "titre_fr": "Évacuation miraculeuse (FR) / Un sauvetage miraculeux (QC)",
+    "titre_en": "Desperate Escape / Miracle Escape",
+    "vol": "Vol Air France 358",
+    "date": "2 août 2005",
+    "appareil": "Airbus A340-300"
+  },
+  {
+    "saison": 4,
+    "numero": 2,
+    "titre_fr": "Pluie de cendres / Tombé du ciel (FR) / Un vol infernal (QC)",
+    "titre_en": "Falling from the Sky / All Engines Failed!",
+    "vol": "Vol British Airways 009",
+    "date": "24 juin 1982",
+    "appareil": "Boeing 747-200B"
+  },
+  {
+    "saison": 4,
+    "numero": 3,
+    "titre_fr": "Tout feu tout flammes / Combat contre le feu (FR) / Incendie à bord (QC)",
+    "titre_en": "Fire Fight / Fiery Landing",
+    "vol": "Vol Air Canada 797",
+    "date": "2 juin 1983",
+    "appareil": "Douglas DC-9-32"
+  },
+  {
+    "saison": 4,
+    "numero": 4,
+    "titre_fr": "Atterrissage fatal / Approche finale (QC)",
+    "titre_en": "Final Approach / Blind Landing / Missed Approach",
+    "vol": "Vol Korean Air 801",
+    "date": "6 août 1997",
+    "appareil": "Boeing 747-300"
+  },
+  {
+    "saison": 4,
+    "numero": 5,
+    "titre_fr": "Danger caché / Boeing incontrôlable (FR) / La défaillance cachée (QC)",
+    "titre_en": "Hidden Danger / Mystery Crashes",
+    "vol": "Accidents liés à la gouverne du Boeing 737 Vol United Airlines 585 Vol USAir 427 Vol Eastwind Airlines 517",
+    "date": "3 mars 1991 8 septembre 1994 9 juin 1996",
+    "appareil": "Boeing 737-200 Boeing 737-300"
+  },
+  {
+    "saison": 4,
+    "numero": 6,
+    "titre_fr": "Panique au-dessus du Pacifique",
+    "titre_en": "Panic Over the Pacific / Six-Mile Plunge",
+    "vol": "Vol China Airlines 006",
+    "date": "19 février 1985",
+    "appareil": "Boeing 747SP"
+  },
+  {
+    "saison": 4,
+    "numero": 7,
+    "titre_fr": "Perdu en plein vol / Trajectoires mortelles (FR) / Collision aérienne (QC)",
+    "titre_en": "Out of Sight / Collision Over LA",
+    "vol": "Collision aérienne de Cerritos (Vol Aeroméxico 498)",
+    "date": "31 août 1986",
+    "appareil": "Douglas DC-9-32 / Piper PA-28-181 Archer"
+  },
+  {
+    "saison": 4,
+    "numero": 8,
+    "titre_fr": "Vol officiel (FR) / L'écrasement d'un avion militaire (QC)",
+    "titre_en": "Fog of War / Flight 21 is Missing / Inbound / Crash in Croatia",
+    "vol": "Vol U.S. Air Force IFO-21",
+    "date": "3 avril 1996",
+    "appareil": "Boeing CT-43A"
+  },
+  {
+    "saison": 4,
+    "numero": 9,
+    "titre_fr": "Le crash de Charm-El-Cheikh (FR) / Vertige (QC)",
+    "titre_en": "Vertigo / Desperate Dive / Deadly Disorientation",
+    "vol": "Vol Flash Airlines 604",
+    "date": "3 janvier 2004",
+    "appareil": "Boeing 737-300"
+  },
+  {
+    "saison": 4,
+    "numero": 10,
+    "titre_fr": "L'avion fantôme",
+    "titre_en": "Ghost Plane / Unconscious Pilot",
+    "vol": "Vol Helios Airways 522",
+    "date": "14 août 2005",
+    "appareil": "Boeing 737-300"
+  },
+  {
+    "saison": 5,
+    "numero": 1,
+    "titre_fr": "Plaqué au sol (FR) / Le Tueur Invisible (QC)",
+    "titre_en": "Invisible Killer / Slammed to the Ground",
+    "vol": "Vol Delta Air Lines 191",
+    "date": "2 août 1985",
+    "appareil": "Lockheed L-1011-1 Tristar"
+  },
+  {
+    "saison": 5,
+    "numero": 2,
+    "titre_fr": "Glissade miraculeuse / Panne sèche (FR) / Le planeur de Gimli (QC)",
+    "titre_en": "Gimli Glider / Deadly Glide / Miracle Flight",
+    "vol": "Vol Air Canada 143",
+    "date": "23 juillet 1983",
+    "appareil": "Boeing 767-200"
+  },
+  {
+    "saison": 5,
+    "numero": 3,
+    "titre_fr": "Enquête sur le DC-10 (FR) / À huis clos (QC)",
+    "titre_en": "Behind Closed Doors",
+    "vol": "Vol American Airlines 96 Vol Turkish Airlines 981",
+    "date": "12 juin 1972 3 mars 1974",
+    "appareil": "McDonnell Douglas DC-10-10"
+  },
+  {
+    "saison": 5,
+    "numero": 4,
+    "titre_fr": "Feu à Bord / Attiser les flammes / Le feu aux poudres / Un courant d'air fatal (QC)",
+    "titre_en": "Fanning the Flames / Cargo Conspiracy / Mystery Fire",
+    "vol": "Vol South African Airways 295",
+    "date": "28 novembre 1987",
+    "appareil": "Boeing 747-200B Combi"
+  },
+  {
+    "saison": 5,
+    "numero": 5,
+    "titre_fr": "Le poids du sort / Surcharge fatale (FR) Un poids mortel (QC)",
+    "titre_en": "Dead Weight",
+    "vol": "Vol Air Midwest 5481",
+    "date": "8 janvier 2003",
+    "appareil": "Beechcraft 1900D"
+  },
+  {
+    "saison": 5,
+    "numero": 6,
+    "titre_fr": "Tempête australe / Au cœur de l'orage (FR) Tempête au sud (QC)",
+    "titre_en": "Cruel Skies",
+    "vol": "Vol Southern Airways 242",
+    "date": "4 avril 1977",
+    "appareil": "Douglas DC-9-31"
+  },
+  {
+    "saison": 5,
+    "numero": 7,
+    "titre_fr": "Preuves explosives / La tragédie d'Air India (QC)",
+    "titre_en": "Air India: Explosive Evidence / Explosive Evidence / Terrorist Bomb Attack",
+    "vol": "Vol Air India 182",
+    "date": "23 juin 1985",
+    "appareil": "Boeing 747-200B"
+  },
+  {
+    "saison": 5,
+    "numero": 8,
+    "titre_fr": "Tragédie dans les Caraïbes (FR) / Des signaux confus (QC)",
+    "titre_en": "Mixed Signals / The Plane That Wouldn't Talk",
+    "vol": "Vol Birgenair 301",
+    "date": "6 février 1996",
+    "appareil": "Boeing 757-200"
+  },
+  {
+    "saison": 5,
+    "numero": 9,
+    "titre_fr": "Atterrissage catastrophe / Une histoire de lampe (FR) / Distraction mortelle (QC)",
+    "titre_en": "Fatal Distraction / Who's at the Controls",
+    "vol": "Vol Eastern Air Lines 401",
+    "date": "29 décembre 1972",
+    "appareil": "Lockheed L-1011-1 Tristar"
+  },
+  {
+    "saison": 5,
+    "numero": 10,
+    "titre_fr": "Collision fatale (FR) / L'attaque fantôme (QC)",
+    "titre_en": "Phantom Strike / Radio Silence / Death over the Amazon",
+    "vol": "Vol Gol 1907",
+    "date": "29 septembre 2006",
+    "appareil": "Boeing 737-800 Embraer Legacy 600"
+  },
+  {
+    "saison": 7,
+    "numero": 1,
+    "titre_fr": "Vol en éclats / Fissures masquées (FR) / Une négligence fatale (QC)",
+    "titre_en": "Scratching The Surface / Shattered in Seconds",
+    "vol": "Vol China Airlines 611",
+    "date": "25 mai 2002",
+    "appareil": "Boeing 747-200B"
+  },
+  {
+    "saison": 7,
+    "numero": 2,
+    "titre_fr": "L'attentat de Lockerbie (FR) / Le désastre de Lockerbie (QC)",
+    "titre_en": "Lockerbie Disaster / Lockerbie / Explosive Device",
+    "vol": "Attentat de Lockerbie (Vol Pan Am 103)",
+    "date": "21 décembre 1988",
+    "appareil": "Boeing 747-100"
+  },
+  {
+    "saison": 7,
+    "numero": 3,
+    "titre_fr": "Débris fantômes / Contrefaçons presque parfaites (FR) Voler en éclats (QC)",
+    "titre_en": "Blown Apart / Deadly Prize / Silent Killer",
+    "vol": "Vol Partnair 394",
+    "date": "8 septembre 1989",
+    "appareil": "Convair 580"
+  },
+  {
+    "saison": 7,
+    "numero": 4,
+    "titre_fr": "Collision en plein vol / Passé inaperçu (FR) / Une trajectoire meurtrière (QC)",
+    "titre_en": "Sight Unseen / Head-On Collision / Crash Course / Collision Course",
+    "vol": "Collision aérienne de Charkhi Dadri (Vol Saudi Arabian Airlines 763 et vol Kazakhstan Airlines 1907)",
+    "date": "12 novembre 1996",
+    "appareil": "Boeing 747-100 / Iliouchine Il-76"
+  },
+  {
+    "saison": 7,
+    "numero": 5,
+    "titre_fr": "Opération Babylift",
+    "titre_en": "Operation Babylift",
+    "vol": "Accident de Tan Son Nhut",
+    "date": "4 avril 1975",
+    "appareil": "Lockheed C-5A Galaxy"
+  },
+  {
+    "saison": 7,
+    "numero": 6,
+    "titre_fr": "Atterrissage forcé / Chute libre (FR) Amerrissage en catastrophe (QC)",
+    "titre_en": "Falling Fast / Ditch the Plane",
+    "vol": "Vol Tuninter 1153",
+    "date": "6 août 2005",
+    "appareil": "ATR 72-200"
+  },
+  {
+    "saison": 7,
+    "numero": 7,
+    "titre_fr": "Disparition d'un jet / Perdu dans l'espace (FR) / La disparition du vol 574 (QC)",
+    "titre_en": "Flight 574: Lost / The Plane That Vanished / Lost in Space",
+    "vol": "Vol Adam Air 574",
+    "date": "1 janvier 2007",
+    "appareil": "Boeing 737-400"
+  },
+  {
+    "saison": 7,
+    "numero": 8,
+    "titre_fr": "Vol glacé (FR) / Gelé en plein ciel (QC)",
+    "titre_en": "Frozen in Flight / Deep Freeze",
+    "vol": "Vol American Eagle 4184",
+    "date": "31 octobre 1994",
+    "appareil": "ATR 72-200"
+  },
+  {
+    "saison": 9,
+    "numero": 1,
+    "titre_fr": "Avion en feu (FR) Panique sur la piste (QC)",
+    "titre_en": "Panic On The Runway / Manchester Runway Disaster",
+    "vol": "Incendie du Boeing 737 de British Airtours (Vol British Airtours 28M)",
+    "date": "22 août 1985",
+    "appareil": "Boeing 737-200 Adv"
+  },
+  {
+    "saison": 9,
+    "numero": 2,
+    "titre_fr": "Chaos dans le cockpit (FR) / Un silence alarmant (QC)",
+    "titre_en": "Alarming Silence / Cockpit Chaos",
+    "vol": "Vol Northwest Airlines 255",
+    "date": "16 août 1987",
+    "appareil": "McDonnell Douglas MD-82"
+  },
+  {
+    "saison": 9,
+    "numero": 3,
+    "titre_fr": "Essai tragique (FR) / Erreur humaine ou défaillance mécanique (QC)",
+    "titre_en": "Pilot vs. Plane",
+    "vol": "Crash de Habsheim",
+    "date": "26 juin 1988",
+    "appareil": "Airbus A320-100"
+  },
+  {
+    "saison": 9,
+    "numero": 4,
+    "titre_fr": "Sauvés de justesse / Embouteillage au contrôle (FR) / Autorisation fatale (QC)",
+    "titre_en": "Cleared for Disaster",
+    "vol": "Collision de l'aéroport de Los Angeles (Vol USAir 1493 et vol SkyWest Airlines 5569)",
+    "date": "1 février 1991",
+    "appareil": "Boeing 737-300 / Fairchild Metroliner III"
+  },
+  {
+    "saison": 9,
+    "numero": 5,
+    "titre_fr": "Tensions au-dessus de la Russie (FR) / Cible détruite (QC)",
+    "titre_en": "Target is Destroyed",
+    "vol": "Vol Korean Air Lines 007",
+    "date": "1 septembre 1983",
+    "appareil": "Boeing 747-200B"
+  },
+  {
+    "saison": 9,
+    "numero": 6,
+    "titre_fr": "Neige sanglante / Coup de froid (FR) / Une erreur qui se répète (QC)",
+    "titre_en": "Cold Case / Snowbound / Unwelcome Addition",
+    "vol": "Vol Air Ontario 1363 Vol USAir 405",
+    "date": "10 mars 1989 22 mars 1992",
+    "appareil": "Fokker F28-1000 Fokker F28-4000"
+  },
+  {
+    "saison": 9,
+    "numero": 7,
+    "titre_fr": "Catastrophe au Mont Sainte-Odile (FR) Hasard funeste (QC)",
+    "titre_en": "Invisible Mountain / The Final Blow / Crashed and Missing / Doomed to Fail",
+    "vol": "Catastrophe du mont Sainte-Odile (Vol Air Inter 148)",
+    "date": "20 janvier 1992",
+    "appareil": "Airbus A320-100"
+  },
+  {
+    "saison": 9,
+    "numero": 8,
+    "titre_fr": "Vacances mortelles / L'aile brisée (FR) / Faille dans le système (QC)",
+    "titre_en": "Cracks in the System / Beach Crash / Miami Mystery / Lost at Sea",
+    "vol": "Vol Chalk's Ocean Airways 101",
+    "date": "19 décembre 2005",
+    "appareil": "Grumman G-73T Mallard"
+  },
+  {
+    "saison": 10,
+    "numero": 1,
+    "titre_fr": "Le drame de l'incompétence / Approche fatale (FR) / Fiasco dans le poste de pilotage (QC)",
+    "titre_en": "Cockpit Failure",
+    "vol": "Vol Crossair 3597",
+    "date": "24 novembre 2001",
+    "appareil": "Avro 146-RJ 100"
+  },
+  {
+    "saison": 10,
+    "numero": 2,
+    "titre_fr": "L'énigme d'Heathrow",
+    "titre_en": "The Heatrow Enigma / Heathrow Crash Landing",
+    "vol": "Vol British Airways 38",
+    "date": "17 janvier 2008",
+    "appareil": "Boeing 777-200ER"
+  },
+  {
+    "saison": 10,
+    "numero": 3,
+    "titre_fr": "Pilote en détresse / Piège glacé",
+    "titre_en": "Pilot Betrayed",
+    "vol": "Vol Scandinavian Airlines 751",
+    "date": "27 décembre 1991",
+    "appareil": "McDonnell Douglas MD-81"
+  },
+  {
+    "saison": 10,
+    "numero": 4,
+    "titre_fr": "Morts de fatigue (QC)",
+    "titre_en": "Buffalo Crash / Dead Tired / Stalled In The Sky",
+    "vol": "Vol Colgan Air 3407",
+    "date": "12 février 2009",
+    "appareil": "Bombardier Dash 8 Q400"
+  },
+  {
+    "saison": 10,
+    "numero": 5,
+    "titre_fr": "Baignade dans l'Hudson (FR) Amerrissage sur l'Hudson (QC)",
+    "titre_en": "Hudson River Runway / Hudson Splash Down",
+    "vol": "Vol US Airways 1549",
+    "date": "15 janvier 2009",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 10,
+    "numero": 6,
+    "titre_fr": "Trois pilotes dans le cockpit / Atterrissage raté (FR) / Qui est au commande? (QC)",
+    "titre_en": "Schiphol Disaster / Who's in Control ? / Mid-Air Landing",
+    "vol": "Vol Turkish Airlines 1951",
+    "date": "25 février 2009",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 11,
+    "numero": 1,
+    "titre_fr": "Dérapage mortel (FR) / Une funeste réputation (QC)",
+    "titre_en": "Deadly Reputation / Nightmare Runway / Disaster Runway",
+    "vol": "Vol TAM 3054",
+    "date": "17 juillet 2007",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 11,
+    "numero": 2,
+    "titre_fr": "Vol à trop haute altitude",
+    "titre_en": "The Plane that Flew Too High / Fatal Climb",
+    "vol": "Vol West Caribbean Airways 708",
+    "date": "16 août 2005",
+    "appareil": "McDonnell Douglas MD-82"
+  },
+  {
+    "saison": 11,
+    "numero": 3,
+    "titre_fr": "Accident controversé / Décision fatale (FR) / Une enquête contreversée (QC)",
+    "titre_en": "Split Decision / Military Crash Conspiracy",
+    "vol": "Vol Arrow Air 1285R",
+    "date": "12 décembre 1985",
+    "appareil": "Douglas DC-8-63CF"
+  },
+  {
+    "saison": 11,
+    "numero": 4,
+    "titre_fr": "Désastre au Texas / Rupture au-dessus du Texas (FR) / Désintégration dans le ciel du Texas (QC)",
+    "titre_en": "Breakup Over Texas",
+    "vol": "Vol Continental Express 2574",
+    "date": "11 septembre 1991",
+    "appareil": "Embraer EMB 120"
+  },
+  {
+    "saison": 11,
+    "numero": 5,
+    "titre_fr": "Le crash de Munich (FR) / La tragédie de Munich (QC)",
+    "titre_en": "Munich Air Disaster / Mayday Munich",
+    "vol": "Accident aérien de Munich (Vol British European Airways 609)",
+    "date": "6 février 1958",
+    "appareil": "Airspeed AS.57 Ambassador"
+  },
+  {
+    "saison": 11,
+    "numero": 6,
+    "titre_fr": "Atterrissage musclé / Demi-tour au milieu de nulle part (FR) Tournant décisif (QC)",
+    "titre_en": "Turning Point / Deadly Design",
+    "vol": "Vol Northwest Airlines 85",
+    "date": "9 octobre 2002",
+    "appareil": "Boeing 747-400"
+  },
+  {
+    "saison": 11,
+    "numero": 7,
+    "titre_fr": "Le cargo de la mort / Autorité fatale (FR) / Mauvaise attitude (QC)",
+    "titre_en": "Bad Attitude / Stansted Crash",
+    "vol": "Vol Korean Air Cargo 8509",
+    "date": "22 décembre 1999",
+    "appareil": "Boeing 747-200F"
+  },
+  {
+    "saison": 11,
+    "numero": 8,
+    "titre_fr": "Dans le collimateur (FR) Angle mort (QC)",
+    "titre_en": "Blind Spot / On Course to Disaster / Hiding in Plane Sight",
+    "vol": "Collision aérienne de San Diego (Vol Pacific Southwest Airlines 182)",
+    "date": "25 septembre 1978",
+    "appareil": "Boeing 727-200 / Cessna 172"
+  },
+  {
+    "saison": 11,
+    "numero": 9,
+    "titre_fr": "Descente aux enfers (FR) / Sous pression (QC)",
+    "titre_en": "Under Pressure / Desert Inferno",
+    "vol": "Vol Nigeria Airways 2120",
+    "date": "11 juillet 1991",
+    "appareil": "Douglas DC-8-61"
+  },
+  {
+    "saison": 11,
+    "numero": 10,
+    "titre_fr": "Tueur à bord (FR) / C'est moi, le problème (QC)",
+    "titre_en": "\"I'm The Problem\" / Murder on Board",
+    "vol": "Vol Pacific Southwest Airlines 1771",
+    "date": "7 décembre 1987",
+    "appareil": "BAe 146-200"
+  },
+  {
+    "saison": 11,
+    "numero": 11,
+    "titre_fr": "Atterrissage extrême / Au milieu de nulle part (FR) / Aucune piste en vue (QC)",
+    "titre_en": "Nowhere To Land / Miracle Landing",
+    "vol": "Vol TACA 110",
+    "date": "24 mai 1988",
+    "appareil": "Boeing 737-300"
+  },
+  {
+    "saison": 11,
+    "numero": 12,
+    "titre_fr": "Vol introuvable (FR) L'avion invisible (QC)",
+    "titre_en": "The Invisible Plane / Zero Visibility / Linate Airport Disaster",
+    "vol": "Collision de l'aéroport de Milan-Linate (Vol Scandinavian Airlines 686)",
+    "date": "8 octobre 2001",
+    "appareil": "McDonnell Douglas MD-87 / Cessna CitationJet"
+  },
+  {
+    "saison": 11,
+    "numero": 13,
+    "titre_fr": "Explosion à Sioux City (FR) Atterrissage impossible (QC)",
+    "titre_en": "Impossible Landing / Sioux City Fireball",
+    "vol": "Vol United Airlines 232",
+    "date": "19 juillet 1989",
+    "appareil": "McDonnell Douglas DC-10-10"
+  },
+  {
+    "saison": 12,
+    "numero": 1,
+    "titre_fr": "Perte de contrôle / Les héros de Cold Bay",
+    "titre_en": "Fight for Control",
+    "vol": "Vol Reeve Aleutian Airways 8",
+    "date": "8 juin 1983",
+    "appareil": "Lockheed L-188 Electra"
+  },
+  {
+    "saison": 12,
+    "numero": 2,
+    "titre_fr": "Feu en cabine / Un feu dans la soute",
+    "titre_en": "Fire in the Hold",
+    "vol": "Vol ValuJet 592",
+    "date": "11 mai 1996",
+    "appareil": "Douglas DC-9-32"
+  },
+  {
+    "saison": 12,
+    "numero": 3,
+    "titre_fr": "Décollage lors d'un typhon / En pleine tornade",
+    "titre_en": "Caution to the Wind / Typhoon Takeoff",
+    "vol": "Vol Singapore Airlines 006",
+    "date": "31 octobre 2000",
+    "appareil": "Boeing 747-400"
+  },
+  {
+    "saison": 12,
+    "numero": 4,
+    "titre_fr": "Poussé à bout",
+    "titre_en": "Pushed to The Limit / Pilot Under Pressure",
+    "vol": "Vol SilkAir 185",
+    "date": "19 décembre 1997",
+    "appareil": "Boeing 737-300"
+  },
+  {
+    "saison": 12,
+    "numero": 5,
+    "titre_fr": "Atterrissage à l'aveugle",
+    "titre_en": "Blind Landing / Crash in the Jungle",
+    "vol": "Vol TANS Perú 204",
+    "date": "23 août 2005",
+    "appareil": "Boeing 737-200 Adv"
+  },
+  {
+    "saison": 12,
+    "numero": 6,
+    "titre_fr": "Désastre dans le Grand Canyon / Le désastre du Grand Canyon",
+    "titre_en": "Grand Canyon Collision / Grand Canyon Disaster / Grand Canyon",
+    "vol": "Collision aérienne du Grand Canyon (Vol TWA 2 et vol United Airlines 718)",
+    "date": "30 juin 1956",
+    "appareil": "Douglas DC-7 Mainliner / Lockheed L-1049 Super Constellation"
+  },
+  {
+    "saison": 12,
+    "numero": 7,
+    "titre_fr": "Record mortel / Perte de moteur",
+    "titre_en": "Catastrophe at O'Hare / America's Deadliest Crash / America's Deadliest",
+    "vol": "Vol American Airlines 191",
+    "date": "25 mai 1979",
+    "appareil": "McDonnell Douglas DC-10-10"
+  },
+  {
+    "saison": 12,
+    "numero": 8,
+    "titre_fr": "Fatale obsession / Panne moteurs",
+    "titre_en": "Focused on Failure / Fatal Fixation",
+    "vol": "Vol United Airlines 173",
+    "date": "28 décembre 1978",
+    "appareil": "Douglas DC-8-61"
+  },
+  {
+    "saison": 12,
+    "numero": 9,
+    "titre_fr": "Game over / Envol impossible",
+    "titre_en": "Lokomotiv Hockey Team Disaster / Russia's Ice Hockey Disaster / Hockey Team Tragedy",
+    "vol": "Crash du Lokomotiv Iaroslavl (Vol Yak-Service 9633)",
+    "date": "7 septembre 2011",
+    "appareil": "Yakovlev Yak-42D"
+  },
+  {
+    "saison": 12,
+    "numero": 10,
+    "titre_fr": "Crash présidentiel / Mort d'un président /",
+    "titre_en": "Death of the President",
+    "vol": "Accident de l'avion présidentiel polonais à Smolensk (Vol 101 de l'armée de l'air polonaise)",
+    "date": "10 avril 2010",
+    "appareil": "Tupolev Tu-154M"
+  },
+  {
+    "saison": 12,
+    "numero": 11,
+    "titre_fr": "Explosion suspecte / Droit à la catastrophe",
+    "titre_en": "Heading To Disaster / Subtle Incapacitation",
+    "vol": "Vol Ethiopian Airlines 409",
+    "date": "25 janvier 2010",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 12,
+    "numero": 12,
+    "titre_fr": "28 secondes pour survivre / Faute de procédures",
+    "titre_en": "28 Seconds To Survive / Seconds to Survive",
+    "vol": "Vol Santa Bárbara Airlines 518",
+    "date": "21 février 2008",
+    "appareil": "ATR 42-300"
+  },
+  {
+    "saison": 12,
+    "numero": 13,
+    "titre_fr": "Le crash du vol Rio-Paris / Rio-Paris : vol disparu",
+    "titre_en": "Air France 447: Vanished / Vanished",
+    "vol": "Vol Air France 447",
+    "date": "1 juin 2009",
+    "appareil": "Airbus A330-200"
+  },
+  {
+    "saison": 13,
+    "numero": 1,
+    "titre_fr": "Dispute mortelle / Colère noire",
+    "titre_en": "Fight to the Death / Britain's Worst Air Crash",
+    "vol": "Vol British European Airways 548",
+    "date": "18 juin 1972",
+    "appareil": "Hawker Siddeley Trident 1C"
+  },
+  {
+    "saison": 13,
+    "numero": 2,
+    "titre_fr": "Sécurité aérienne défaillante / Menace invisible",
+    "titre_en": "Speed Trap",
+    "vol": "Vol Hughes Airwest 706",
+    "date": "6 juin 1971",
+    "appareil": "Douglas DC-9-31 / McDonnell Douglas F-4 Phantom II"
+  },
+  {
+    "saison": 13,
+    "numero": 3,
+    "titre_fr": "Lost in translation / Perte de repères",
+    "titre_en": "Lost in translation",
+    "vol": "Vol Crossair 498",
+    "date": "10 janvier 2000",
+    "appareil": "Saab 340B"
+  },
+  {
+    "saison": 13,
+    "numero": 4,
+    "titre_fr": "Le fleuve glacé / Crash sur le Potomac",
+    "titre_en": "Disaster on the Potomac / Tragedy on the Potomac",
+    "vol": "Vol Air Florida 90",
+    "date": "13 janvier 1982",
+    "appareil": "Boeing 737-200"
+  },
+  {
+    "saison": 13,
+    "numero": 5,
+    "titre_fr": "Catastrophe dans le Queens / La tragédie du Queens",
+    "titre_en": "Disaster Over New York / Queens Catastrophe",
+    "vol": "Vol American Airlines 587",
+    "date": "12 novembre 2001",
+    "appareil": "Airbus A300B4-605R"
+  },
+  {
+    "saison": 13,
+    "numero": 6,
+    "titre_fr": "Au cœur de la tempête / Dans l'œil du cyclone",
+    "titre_en": "Into the Eye of the Storm",
+    "vol": "Incident du chasseur d'ouragans NOAA42",
+    "date": "15 septembre 1989",
+    "appareil": "Lockheed WP-3D Orion"
+  },
+  {
+    "saison": 13,
+    "numero": 7,
+    "titre_fr": "Massacre au-dessus de la Méditerranée / Énigme à l'italienne",
+    "titre_en": "Massacre Over The Mediterranean",
+    "vol": "Tragédie d'Ustica (Vol Itavia 870)",
+    "date": "27 juin 1980",
+    "appareil": "Douglas DC-9-15"
+  },
+  {
+    "saison": 13,
+    "numero": 8,
+    "titre_fr": "Test Mortel / Test négatif",
+    "titre_en": "Imperfect Pitch / Deadly Test",
+    "vol": "Vol XL Airways Germany 888T",
+    "date": "27 novembre 2008",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 13,
+    "numero": 9,
+    "titre_fr": "Terreur au Paradis / Cauchemar au Paradis",
+    "titre_en": "Terror In Paradise",
+    "vol": "Vol Air Moorea 1121",
+    "date": "9 août 2007",
+    "appareil": "De Havilland Canada DHC-6 Twin Otter"
+  },
+  {
+    "saison": 13,
+    "numero": 10,
+    "titre_fr": "Le Titanic du ciel / Un géant en péril",
+    "titre_en": "Titanic in the Sky / Qantas 32: Titanic in the Sky / Qantas 32",
+    "vol": "Vol Qantas 32",
+    "date": "4 novembre 2010",
+    "appareil": "Airbus A380-800"
+  },
+  {
+    "saison": 14,
+    "numero": 1,
+    "titre_fr": "Panne de moteur",
+    "titre_en": "Choosing Sides / Motorway Plane Crash / M1 Plane Crash / Total Engine Failure",
+    "vol": "Vol British Midland 092",
+    "date": "8 janvier 1989",
+    "appareil": "Boeing 737-400"
+  },
+  {
+    "saison": 14,
+    "numero": 2,
+    "titre_fr": "Niki Lauda : tragédie dans le ciel / Repousser les limites",
+    "titre_en": "Niki Lauda : Testing the Limits / Niki Lauda: Tragedy in the Air",
+    "vol": "Vol Lauda Air 004",
+    "date": "26 mai 1991",
+    "appareil": "Boeing 767-300ER"
+  },
+  {
+    "saison": 14,
+    "numero": 3,
+    "titre_fr": "Disparition troublante",
+    "titre_en": "Vanishing Act",
+    "vol": "Vol Varig 254",
+    "date": "3 septembre 1989",
+    "appareil": "Boeing 737-200"
+  },
+  {
+    "saison": 14,
+    "numero": 4,
+    "titre_fr": "Évanouis dans la jungle",
+    "titre_en": "Sideswiped",
+    "vol": "Vol Copa Airlines 201",
+    "date": "6 juin 1992",
+    "appareil": "Boeing 737-200 Adv"
+  },
+  {
+    "saison": 14,
+    "numero": 5,
+    "titre_fr": "Tragédie à Narita",
+    "titre_en": "The Final Push / Death at Narita",
+    "vol": "Vol FedEx Express 14 Vol FedEx Express 80",
+    "date": "31 juillet 1997 23 mars 2009",
+    "appareil": "McDonnell Douglas MD-11F"
+  },
+  {
+    "saison": 14,
+    "numero": 6,
+    "titre_fr": "La malédiction Kennedy",
+    "titre_en": "The Death Of JFK Jr.",
+    "vol": "Accident de l'avion de John F. Kennedy Jr.",
+    "date": "16 juillet 1999",
+    "appareil": "Piper 32 Saragotta II"
+  },
+  {
+    "saison": 14,
+    "numero": 7,
+    "titre_fr": "Le Concorde en flammes",
+    "titre_en": "Concorde – Up in Flames",
+    "vol": "Accident du Concorde (Vol Air France 4590)",
+    "date": "25 juillet 2000",
+    "appareil": "Concorde"
+  },
+  {
+    "saison": 14,
+    "numero": 8,
+    "titre_fr": "Carnage en banlieue",
+    "titre_en": "Accident or Assassination / Inner City Carnage",
+    "vol": "Crash d'un Learjet 45 à Mexico",
+    "date": "4 novembre 2008",
+    "appareil": "Learjet 45"
+  },
+  {
+    "saison": 14,
+    "numero": 9,
+    "titre_fr": "Le sort s'acharne",
+    "titre_en": "No Clear Options / 3rd Time Unlucky",
+    "vol": "Vol Manx2 7100",
+    "date": "10 février 2011",
+    "appareil": "Fairchild SA227-BC Metro III"
+  },
+  {
+    "saison": 14,
+    "numero": 10,
+    "titre_fr": "Drame en arctique",
+    "titre_en": "Death in The Arctic / Crash in Canada",
+    "vol": "Vol First Air 6560",
+    "date": "20 août 2011",
+    "appareil": "Boeing 737-200C"
+  },
+  {
+    "saison": 14,
+    "numero": 11,
+    "titre_fr": "Le mystère du vol 370 Malaysia Airlines",
+    "titre_en": "What Happened to MH370? / Malaysian 370: What Happened?",
+    "vol": "Vol Malaysia Airlines 370",
+    "date": "8 mars 2014",
+    "appareil": "Boeing 777-200ER"
+  },
+  {
+    "saison": 15,
+    "numero": 1,
+    "titre_fr": "Transmission fatale",
+    "titre_en": "Fatal Transmission",
+    "vol": "Catastrophe de Quincy",
+    "date": "19 novembre 1996",
+    "appareil": "Beechcraft 1900C Beechcraft King Air A90"
+  },
+  {
+    "saison": 15,
+    "numero": 2,
+    "titre_fr": "Terreur à San Francisco",
+    "titre_en": "Terror in San Francisco",
+    "vol": "Vol Asiana Airlines 214",
+    "date": "6 juillet 2013",
+    "appareil": "Boeing 777-200ER"
+  },
+  {
+    "saison": 15,
+    "numero": 3,
+    "titre_fr": "Catastrophe en haute altitude / Le crash d’Amsterdam",
+    "titre_en": "High Rise Catastrophe / Amsterdam Air Crash",
+    "vol": "Vol El Al 1862",
+    "date": "4 octobre 1992",
+    "appareil": "Boeing 747-200F"
+  },
+  {
+    "saison": 15,
+    "numero": 4,
+    "titre_fr": "Livraison Mortelle",
+    "titre_en": "Fatal Delivery",
+    "vol": "Vol UPS Airlines 6",
+    "date": "3 septembre 2010",
+    "appareil": "Boeing 747-400F"
+  },
+  {
+    "saison": 15,
+    "numero": 5,
+    "titre_fr": "Mission mortelle",
+    "titre_en": "Deadly Mission",
+    "vol": "Accident du DC-6 des Nations unies à Ndola (Vol Transair Sweden 001)",
+    "date": "18 septembre 1961",
+    "appareil": "Douglas DC-6B"
+  },
+  {
+    "saison": 15,
+    "numero": 6,
+    "titre_fr": "Au bord du désastre",
+    "titre_en": "Edge of Disaster",
+    "vol": "Vol Atlantic Airways 670",
+    "date": "10 octobre 2006",
+    "appareil": "BAe 146-200"
+  },
+  {
+    "saison": 15,
+    "numero": 7,
+    "titre_fr": "Retard Mortel",
+    "titre_en": "Deadly Delay / Fatal Delay",
+    "vol": "Vol Spanair 5022",
+    "date": "20 aout 2008",
+    "appareil": "McDonnell Douglas MD-82"
+  },
+  {
+    "saison": 15,
+    "numero": 8,
+    "titre_fr": "Terrible conclusion",
+    "titre_en": "Fatal Focus",
+    "vol": "Vol Garuda Indonesia 200",
+    "date": "7 mars 2007",
+    "appareil": "Boeing 737-400"
+  },
+  {
+    "saison": 15,
+    "numero": 9,
+    "titre_fr": "Impact explosif",
+    "titre_en": "Steep Impact",
+    "vol": "Vol Atlantic Southeast Airlines 2311",
+    "date": "5 avril 1991",
+    "appareil": "Embraer EMB 120"
+  },
+  {
+    "saison": 15,
+    "numero": 10,
+    "titre_fr": "Carnage à São Paulo",
+    "titre_en": "Carnage in Sao Paulo",
+    "vol": "Vol TAM 402",
+    "date": "31 octobre 1996",
+    "appareil": "Fokker F100"
+  },
+  {
+    "saison": 16,
+    "numero": 1,
+    "titre_fr": "Silence de mort",
+    "titre_en": "Deadly Silence",
+    "vol": "Accident d'un Learjet 35 dans le Dakota du Sud",
+    "date": "25 octobre 1999",
+    "appareil": "Learjet 35"
+  },
+  {
+    "saison": 16,
+    "numero": 2,
+    "titre_fr": "L'attaque du Pentagone",
+    "titre_en": "9/11: The Pentagon Attack",
+    "vol": "Vol American Airlines 77",
+    "date": "11 septembre 2001",
+    "appareil": "Boeing 757-200"
+  },
+  {
+    "saison": 16,
+    "numero": 3,
+    "titre_fr": "Désastre à Tenerife / La catastrophe de Tenerife",
+    "titre_en": "Disaster at Tenerife",
+    "vol": "Collision de l'aéroport de Tenerife (Vol KLM 4805 et vol Pan Am 1736)",
+    "date": "27 mars 1977",
+    "appareil": "Boeing 747-200 , Boeing 747-100"
+  },
+  {
+    "saison": 16,
+    "numero": 4,
+    "titre_fr": "Un détail crucial",
+    "titre_en": "Deadly Detail",
+    "vol": "Vol China Airlines 120",
+    "date": "20 août 2007",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 16,
+    "numero": 5,
+    "titre_fr": "Détour mortel",
+    "titre_en": "Deadly Detour",
+    "vol": "Collision aérienne de Quiberon (Vol Proteus Airlines 706)",
+    "date": "30 juillet 1998",
+    "appareil": "Beechcraft 1900D Cessna 177"
+  },
+  {
+    "saison": 16,
+    "numero": 6,
+    "titre_fr": "Approche dangereuse",
+    "titre_en": "Dangerous Approach",
+    "vol": "Vol Trans-Colorado Airlines 2286",
+    "date": "19 janvier 1988",
+    "appareil": "Fairchild SA227-AC Metro III"
+  },
+  {
+    "saison": 16,
+    "numero": 7,
+    "titre_fr": "Meurtre dans les airs / Meurtres dans les airs",
+    "titre_en": "Murder in the Skies",
+    "vol": "Crash de l'A320 de Germanwings (Vol Germanwings 9525)",
+    "date": "24 mars 2015",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 16,
+    "numero": 8,
+    "titre_fr": "En eaux troubles",
+    "titre_en": "River Runway",
+    "vol": "Vol Garuda Indonesia 421",
+    "date": "16 janvier 2002",
+    "appareil": "Boeing 737-300"
+  },
+  {
+    "saison": 16,
+    "numero": 9,
+    "titre_fr": "Solution mortelle",
+    "titre_en": "Deadly Solution",
+    "vol": "Vol Indonesia AirAsia 8501",
+    "date": "28 décembre 2014",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 16,
+    "numero": 10,
+    "titre_fr": "Cauchemar afghan",
+    "titre_en": "Afghan Nightmare",
+    "vol": "Vol National Airlines 102",
+    "date": "29 avril 2013",
+    "appareil": "Boeing 747-400BCF"
+  },
+  {
+    "saison": 17,
+    "numero": 1,
+    "titre_fr": "Attitude mortelle",
+    "titre_en": "Killer Attitude",
+    "vol": "Vol Northwest Airlink 5719",
+    "date": "1 décembre 1993",
+    "appareil": "British Aerospace JetStream 31"
+  },
+  {
+    "saison": 17,
+    "numero": 2,
+    "titre_fr": "Mythe mortel",
+    "titre_en": "Deadly Myth",
+    "vol": "Vol Comair 3272",
+    "date": "9 janvier 1997",
+    "appareil": "Embraer EMB 120"
+  },
+  {
+    "saison": 17,
+    "numero": 3,
+    "titre_fr": "Point de rupture",
+    "titre_en": "Turning Point",
+    "vol": "Vol Air China 129",
+    "date": "15 avril 2002",
+    "appareil": "Boeing 767-200ER"
+  },
+  {
+    "saison": 17,
+    "numero": 4,
+    "titre_fr": "Preuve explosive",
+    "titre_en": "Explosive Proof",
+    "vol": "Vol TWA 800",
+    "date": "17 juillet 1996",
+    "appareil": "Boeing 747-100"
+  },
+  {
+    "saison": 17,
+    "numero": 5,
+    "titre_fr": "Un virage fatal",
+    "titre_en": "Lethal Turn",
+    "vol": "Vol Garuda Indonesia 152",
+    "date": "26 septembre 1997",
+    "appareil": "Airbus A300B4-200"
+  },
+  {
+    "saison": 17,
+    "numero": 6,
+    "titre_fr": "En pleine tempête",
+    "titre_en": "Storming Out",
+    "vol": "Vol USAir 1016",
+    "date": "2 juillet 1994",
+    "appareil": "Douglas DC-9-31"
+  },
+  {
+    "saison": 17,
+    "numero": 7,
+    "titre_fr": "Crash en direct",
+    "titre_en": "Caught On Tape",
+    "vol": "Vol TransAsia Airways 235",
+    "date": "4 février 2015",
+    "appareil": "ATR 72-600"
+  },
+  {
+    "saison": 17,
+    "numero": 8,
+    "titre_fr": "Terreur au-dessus de l'Égypte",
+    "titre_en": "Terror Over Egypt",
+    "vol": "Vol Metrojet 9268",
+    "date": "31 octobre 2015",
+    "appareil": "Airbus A321-200"
+  },
+  {
+    "saison": 17,
+    "numero": 9,
+    "titre_fr": "Discussions mortelles",
+    "titre_en": "Deadly Discussions",
+    "vol": "Vol LAPA 3142",
+    "date": "31 août 1999",
+    "appareil": "Boeing 737-200C"
+  },
+  {
+    "saison": 17,
+    "numero": 10,
+    "titre_fr": "L'Avion perdu",
+    "titre_en": "The Lost Plane",
+    "vol": "Vol Thai Airways International 311",
+    "date": "31 juillet 1992",
+    "appareil": "Airbus A310-300"
+  },
+  {
+    "saison": 18,
+    "numero": 1,
+    "titre_fr": "Les rouages de la catastrophe",
+    "titre_en": "Nuts and Bolts",
+    "vol": "Vol Emery Worldwide 17",
+    "date": "16 février 2000",
+    "appareil": "Douglas DC-8-71F"
+  },
+  {
+    "saison": 18,
+    "numero": 2,
+    "titre_fr": "Emporté par le vent",
+    "titre_en": "Blown Away",
+    "vol": "Vol TransAsia Airways 222",
+    "date": "23 juillet 2014",
+    "appareil": "ATR 72-500"
+  },
+  {
+    "saison": 18,
+    "numero": 3,
+    "titre_fr": "Faille au décollage",
+    "titre_en": "Deadly Distraction",
+    "vol": "Vol Delta Air Lines 1141",
+    "date": "31 août 1988",
+    "appareil": "Boeing 727-200 Adv"
+  },
+  {
+    "saison": 18,
+    "numero": 4,
+    "titre_fr": "Zone de guerre en Ukraine",
+    "titre_en": "Deadly Airspace",
+    "vol": "Vol Malaysia Airlines 17",
+    "date": "17 juillet 2014",
+    "appareil": "Boeing 777-200ER"
+  },
+  {
+    "saison": 18,
+    "numero": 5,
+    "titre_fr": "Test mortel en Indonésie",
+    "titre_en": "Deadly Display",
+    "vol": "Accident du Soukhoï SuperJet 100 sur le Salak",
+    "date": "9 mai 2012",
+    "appareil": "Soukhoï SuperJet 100"
+  },
+  {
+    "saison": 18,
+    "numero": 6,
+    "titre_fr": "Explosion en orbite",
+    "titre_en": "Deadly Mission",
+    "vol": "Accident du VSS Enterprise",
+    "date": "31 octobre 2014",
+    "appareil": "SpaceShipTwo"
+  },
+  {
+    "saison": 18,
+    "numero": 7,
+    "titre_fr": "Chute libre /",
+    "titre_en": "Free Fall",
+    "vol": "Vol Qantas 72",
+    "date": "7 octobre 2008",
+    "appareil": "Airbus A330-300"
+  },
+  {
+    "saison": 18,
+    "numero": 8,
+    "titre_fr": "Inclinaison fatale",
+    "titre_en": "Deadly Inclination",
+    "vol": "Vol Alitalia 404",
+    "date": "14 novembre 1990",
+    "appareil": "Douglas DC-9-32"
+  },
+  {
+    "saison": 18,
+    "numero": 9,
+    "titre_fr": "Virage mortel",
+    "titre_en": "Deadly Go Round",
+    "vol": "Vol China Airlines 140",
+    "date": "26 avril 1994",
+    "appareil": "Airbus A300B4-622R"
+  },
+  {
+    "saison": 18,
+    "numero": 10,
+    "titre_fr": "Les dangers de l'hiver",
+    "titre_en": "Dead Of Winter",
+    "vol": "Vol Continental Airlines 1713",
+    "date": "15 novembre 1987",
+    "appareil": "Douglas DC-9-14"
+  },
+  {
+    "saison": 19,
+    "numero": 1,
+    "titre_fr": "Descente mortelle",
+    "titre_en": "Deadly Descent",
+    "vol": "Vol Cathay Pacific 780",
+    "date": "13 avril 2010",
+    "appareil": "Airbus A330-300"
+  },
+  {
+    "saison": 19,
+    "numero": 2,
+    "titre_fr": "Course contre la mort",
+    "titre_en": "Death Race",
+    "vol": "Accident de la course aérienne de Reno",
+    "date": "16 septembre 2011",
+    "appareil": "North American P-51 Mustang ( The Galloping Ghost )"
+  },
+  {
+    "saison": 19,
+    "numero": 3,
+    "titre_fr": "Une approche fatale",
+    "titre_en": "Fatal Approach",
+    "vol": "Vol KLM Cityhopper 433",
+    "date": "4 avril 1994",
+    "appareil": "Saab 340B"
+  },
+  {
+    "saison": 19,
+    "numero": 4,
+    "titre_fr": "À la frontière",
+    "titre_en": "Borderline Tactics",
+    "vol": "Vol American International Airways 808",
+    "date": "18 août 1993",
+    "appareil": "Douglas DC-8-61F"
+  },
+  {
+    "saison": 19,
+    "numero": 5,
+    "titre_fr": "Chute fatale",
+    "titre_en": "Deadly Pitch",
+    "vol": "Vol Fine Air 101",
+    "date": "7 août 1997",
+    "appareil": "Douglas DC-8-61F"
+  },
+  {
+    "saison": 19,
+    "numero": 6,
+    "titre_fr": "Catastrophe à Bucarest",
+    "titre_en": "Fatal Climb",
+    "vol": "Vol TAROM 371",
+    "date": "31 mars 1995",
+    "appareil": "Airbus A310-300"
+  },
+  {
+    "saison": 19,
+    "numero": 7,
+    "titre_fr": "Le coupable des Rocheuses",
+    "titre_en": "Runway Runoff",
+    "vol": "Vol Continental Airlines 1404",
+    "date": "20 décembre 2008",
+    "appareil": "Boeing 737-500"
+  },
+  {
+    "saison": 19,
+    "numero": 8,
+    "titre_fr": "Limites fatales",
+    "titre_en": "Lethal Limits",
+    "vol": "Vol Aeroflot 821",
+    "date": "14 septembre 2008",
+    "appareil": "Boeing 737-500"
+  },
+  {
+    "saison": 19,
+    "numero": 9,
+    "titre_fr": "Tragédie footballistique",
+    "titre_en": "Football Tragedy",
+    "vol": "Vol LaMia 2933",
+    "date": "28 novembre 2016",
+    "appareil": "Avro 146-RJ 85"
+  },
+  {
+    "saison": 19,
+    "numero": 10,
+    "titre_fr": "Couru d'avance",
+    "titre_en": "Slam Dunk",
+    "vol": "Vol United Express 6291",
+    "date": "7 janvier 1994",
+    "appareil": "British Aerospace Jetstream 41"
+  },
+  {
+    "saison": 20,
+    "numero": 1,
+    "titre_fr": "Crash à Katmandou",
+    "titre_en": "Kathmandu Descent",
+    "vol": "Vol Pakistan International Airlines 268",
+    "date": "28 septembre 1992",
+    "appareil": "Airbus A300B4-200"
+  },
+  {
+    "saison": 20,
+    "numero": 2,
+    "titre_fr": "Angle d'attaque impossible",
+    "titre_en": "Impossible Pitch",
+    "vol": "Vol West Air Sweden 294",
+    "date": "8 janvier 2016",
+    "appareil": "Bombardier CRJ-200 (F)"
+  },
+  {
+    "saison": 20,
+    "numero": 3,
+    "titre_fr": "Atterrissage explosif",
+    "titre_en": "Explosive Touchdown",
+    "vol": "Vol Uni Air 873",
+    "date": "24 août 1999",
+    "appareil": "McDonnell Douglas MD-90"
+  },
+  {
+    "saison": 20,
+    "numero": 4,
+    "titre_fr": "Chaos sur la piste",
+    "titre_en": "Taxiway Turmoil",
+    "vol": "Collision de l'aéroport de Détroit (Vol Northwest Airlines 1482 et vol Northwest Airlines 299)",
+    "date": "3 décembre 1990",
+    "appareil": "Boeing 727-200 Adv , Douglas DC-9-14"
+  },
+  {
+    "saison": 20,
+    "numero": 5,
+    "titre_fr": "Tempête tropicale",
+    "titre_en": "Runway Breakup",
+    "vol": "Vol AIRES 8250",
+    "date": "16 août 2010",
+    "appareil": "Boeing 737-700"
+  },
+  {
+    "saison": 20,
+    "numero": 6,
+    "titre_fr": "Descente gelée",
+    "titre_en": "Icy Descent",
+    "vol": "Vol Sol Líneas Aéreas 5428",
+    "date": "18 mai 2011",
+    "appareil": "Saab 340A"
+  },
+  {
+    "saison": 20,
+    "numero": 7,
+    "titre_fr": "Amerrissage dans l'Atlantique",
+    "titre_en": "Atlantic Ditching",
+    "vol": "Vol Cougar Helicopters 91",
+    "date": "12 mars 2009",
+    "appareil": "Sikorsky S-92A"
+  },
+  {
+    "saison": 20,
+    "numero": 8,
+    "titre_fr": "Sans crier gare",
+    "titre_en": "No Warning",
+    "vol": "Vol Trigana Air Service 267",
+    "date": "16 août 2015",
+    "appareil": "ATR 42-300"
+  },
+  {
+    "saison": 20,
+    "numero": 9,
+    "titre_fr": "Un tueur dans le cockpit",
+    "titre_en": "Cockpit Killer",
+    "vol": "Vol LAM Mozambique Airlines 470",
+    "date": "29 novembre 2013",
+    "appareil": "Embraer 190"
+  },
+  {
+    "saison": 20,
+    "numero": 10,
+    "titre_fr": "Équipage tempétueux",
+    "titre_en": "Stormy Cockpit",
+    "vol": "Vol Kenya Airways 507",
+    "date": "5 mai 2007",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 21,
+    "numero": 1,
+    "titre_fr": "Cauchemar en mer du Nord",
+    "titre_en": "North Sea Nightmare",
+    "vol": "Vol Loganair 6780",
+    "date": "15 décembre 2014",
+    "appareil": "Saab 2000"
+  },
+  {
+    "saison": 21,
+    "numero": 2,
+    "titre_fr": "Collision meurtrière",
+    "titre_en": "Playing Catch Up",
+    "vol": "Vol ExecuFlight 1526",
+    "date": "10 novembre 2015",
+    "appareil": "British Aerospace BAe 125"
+  },
+  {
+    "saison": 21,
+    "numero": 3,
+    "titre_fr": "Décollage tragique",
+    "titre_en": "Tragic Takeoff",
+    "vol": "Vol Comair 5191",
+    "date": "27 août 2006",
+    "appareil": "Bombardier CRJ-100ER"
+  },
+  {
+    "saison": 21,
+    "numero": 4,
+    "titre_fr": "Cloué au sol",
+    "titre_en": "Grounded: Boeing Max 8",
+    "vol": "Vol Lion Air 610",
+    "date": "29 octobre 2018",
+    "appareil": "Boeing 737 Max 8"
+  },
+  {
+    "saison": 21,
+    "numero": 5,
+    "titre_fr": "Catastrophe en cabine",
+    "titre_en": "Cabin Catastrophe",
+    "vol": "Vol Southwest Airlines 1380",
+    "date": "17 avril 2018",
+    "appareil": "Boeing 737-700"
+  },
+  {
+    "saison": 21,
+    "numero": 6,
+    "titre_fr": "Défaillance à Katmandou",
+    "titre_en": "Meltdown Over Kathmandu",
+    "vol": "Vol US-Bangla Airlines 211",
+    "date": "12 mars 2018",
+    "appareil": "Bombardier Dash 8-Q400"
+  },
+  {
+    "saison": 21,
+    "numero": 7,
+    "titre_fr": "Mission catastrophe",
+    "titre_en": "Mission Disaster",
+    "vol": "Incident d'un KC-135 Stratotanker de l'US Air Force",
+    "date": "6 février 1991",
+    "appareil": "Boeing KC-135 Stratotanker"
+  },
+  {
+    "saison": 21,
+    "numero": 8,
+    "titre_fr": "Pilotes à la dérive",
+    "titre_en": "Caught in a Jam",
+    "vol": "Vol Ansett New Zealand 703",
+    "date": "9 juin 1995",
+    "appareil": "De Havilland Canada DHC-8-100"
+  },
+  {
+    "saison": 21,
+    "numero": 9,
+    "titre_fr": "Atterrissage imminent",
+    "titre_en": "Seconds From Touchdown",
+    "vol": "Vol Propair 420",
+    "date": "18 juin 1998",
+    "appareil": "Fairchild Metroliner SA226"
+  },
+  {
+    "saison": 21,
+    "numero": 10,
+    "titre_fr": "Livraison fatale",
+    "titre_en": "Deadly Delivery",
+    "vol": "Vol UPS Airlines 1354",
+    "date": "14 août 2013",
+    "appareil": "Airbus A300F4-622R"
+  },
+  {
+    "saison": 22,
+    "numero": 1,
+    "titre_fr": "Circuit d'attente",
+    "titre_en": "Holding Pattern",
+    "vol": "Vol Flydubai 981",
+    "date": "19 mars 2016",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 22,
+    "numero": 2,
+    "titre_fr": "Péril sur Faro",
+    "titre_en": "Peril Over Portugal",
+    "vol": "Vol Martinair 495",
+    "date": "21 décembre 1992",
+    "appareil": "McDonnell Douglas DC-10-30CF"
+  },
+  {
+    "saison": 22,
+    "numero": 3,
+    "titre_fr": "Bombardier à terre",
+    "titre_en": "Stealth Bomber Down",
+    "vol": "Accident d'un B-2 de l'US Air Force à Guam",
+    "date": "23 février 2008",
+    "appareil": "Northrop B-2 Spirit"
+  },
+  {
+    "saison": 22,
+    "numero": 4,
+    "titre_fr": "Double problème",
+    "titre_en": "Double Trouble",
+    "vol": "Vol Trans-Air Service 671",
+    "date": "31 mars 1992",
+    "appareil": "Boeing 707-320C"
+  },
+  {
+    "saison": 22,
+    "numero": 5,
+    "titre_fr": "Chute dans le Pacifique",
+    "titre_en": "Pacific Plunge",
+    "vol": "Vol Alaska Airlines 261",
+    "date": "31 janvier 2000",
+    "appareil": "McDonnell Douglas MD-83"
+  },
+  {
+    "saison": 22,
+    "numero": 6,
+    "titre_fr": "Danger sur le Michigan",
+    "titre_en": "Terror Over Michigan",
+    "vol": "Vol TWA 841",
+    "date": "4 avril 1979",
+    "appareil": "Boeing 727-31"
+  },
+  {
+    "saison": 22,
+    "numero": 7,
+    "titre_fr": "Terreur en trois actes",
+    "titre_en": "Tree Strike Terror",
+    "vol": "Vol American Airlines 1572",
+    "date": "12 novembre 1995",
+    "appareil": "McDonnell Douglas MD-83"
+  },
+  {
+    "saison": 22,
+    "numero": 8,
+    "titre_fr": "Dans le noir complet",
+    "titre_en": "Pitch Black",
+    "vol": "Vol Air Illinois 710",
+    "date": "11 octobre 1983",
+    "appareil": "Hawker Siddeley HS.748"
+  },
+  {
+    "saison": 22,
+    "numero": 9,
+    "titre_fr": "Turbo défaillant",
+    "titre_en": "Turboprop Terror",
+    "vol": "Vol Flagship Airlines 3379",
+    "date": "13 décembre 1994",
+    "appareil": "British Aerospace Jetstream 32"
+  },
+  {
+    "saison": 22,
+    "numero": 10,
+    "titre_fr": "La mort d'une légende",
+    "titre_en": "Loss of a Legend",
+    "vol": "Accident de l'hélicoptère de Kobe Bryant",
+    "date": "26 janvier 2020",
+    "appareil": "Sikorsky S-76B"
+  },
+  {
+    "saison": 23,
+    "numero": 1,
+    "titre_fr": "Échange fatal",
+    "titre_en": "Deadly Exchange",
+    "vol": "Vol Corporate Airlines 5966",
+    "date": "19 octobre 2004",
+    "appareil": "British Aerospace Jetstream 32"
+  },
+  {
+    "saison": 23,
+    "numero": 2,
+    "titre_fr": "Erreurs en série",
+    "titre_en": "Mixed Signals",
+    "vol": "Vol Independent Air 1851",
+    "date": "8 février 1989",
+    "appareil": "Boeing 707-330B"
+  },
+  {
+    "saison": 23,
+    "numero": 3,
+    "titre_fr": "Point de pression",
+    "titre_en": "Pressure Point",
+    "vol": "Vol Japan Airlines 123",
+    "date": "12 août 1985",
+    "appareil": "Boeing 747 SR"
+  },
+  {
+    "saison": 23,
+    "numero": 4,
+    "titre_fr": "Perte de puissance",
+    "titre_en": "Power Play",
+    "vol": "Vol Airlines PNG 1600",
+    "date": "13 octobre 2011",
+    "appareil": "De Havilland Canada DHC-8-100"
+  },
+  {
+    "saison": 23,
+    "numero": 5,
+    "titre_fr": "Catastrophe évitée / Contrôle zéro",
+    "titre_en": "Control Catastrophe",
+    "vol": "Vol Air Astana 1388",
+    "date": "11 novembre 2018",
+    "appareil": "Embraer 190"
+  },
+  {
+    "saison": 23,
+    "numero": 6,
+    "titre_fr": "Chaos en cabine",
+    "titre_en": "Cockpit Catastrophe",
+    "vol": "Vol Sichuan Airlines 8633",
+    "date": "14 mai 2018",
+    "appareil": "Airbus A319-100"
+  },
+  {
+    "saison": 23,
+    "numero": 7,
+    "titre_fr": "Crash au paradis",
+    "titre_en": "Dream Flight Disaster",
+    "vol": "Accident d'un DHC-2 de Sydney Seaplanes en Australie",
+    "date": "31 décembre 2017",
+    "appareil": "De Havilland Canada DHC-2 Beaver"
+  },
+  {
+    "saison": 23,
+    "numero": 8,
+    "titre_fr": "Bluff mortel",
+    "titre_en": "Deadly Deception",
+    "vol": "Vol Balkan Bulgarian Airlines 013",
+    "date": "7 mars 1983",
+    "appareil": "Antonov An-24B"
+  },
+  {
+    "saison": 23,
+    "numero": 9,
+    "titre_fr": "Désastre en livraison",
+    "titre_en": "Delivery To Disaster",
+    "vol": "Vol Atlas Air 3591",
+    "date": "23 février 2019",
+    "appareil": "Boeing 767-300ER (BCF)"
+  },
+  {
+    "saison": 23,
+    "numero": 10,
+    "titre_fr": "Mystère en Méditerranée",
+    "titre_en": "Mystery Over The Mediterranean",
+    "vol": "Vol EgyptAir 804",
+    "date": "19 mai 2016",
+    "appareil": "Airbus A320-200"
+  },
+  {
+    "saison": 24,
+    "numero": 1,
+    "titre_fr": "Terreur au-dessus du Pacifique",
+    "titre_en": "Terror Over the Pacific",
+    "vol": "Vol United Airlines 811",
+    "date": "24 février 1989",
+    "appareil": "Boeing 747-100"
+  },
+  {
+    "saison": 24,
+    "numero": 2,
+    "titre_fr": "Cauchemar en Alaska",
+    "titre_en": "Disaster at Dutch Harbour",
+    "vol": "Vol PenAir 3296",
+    "date": "17 octobre 2019",
+    "appareil": "Saab 2000"
+  },
+  {
+    "saison": 24,
+    "numero": 3,
+    "titre_fr": "Décollage fatal",
+    "titre_en": "Deadly Departure",
+    "vol": "Vol Air Transport International 782",
+    "date": "16 février 1995",
+    "appareil": "Douglas DC-8-63F"
+  },
+  {
+    "saison": 24,
+    "numero": 4,
+    "titre_fr": "Sans crier gare",
+    "titre_en": "Without Warning",
+    "vol": "Collision aérienne de 2019 en Alaska",
+    "date": "13 mai 2019",
+    "appareil": "De Havilland Canada DHC-2 Beaver / De Havilland Canada DHC-3 Otter"
+  },
+  {
+    "saison": 24,
+    "numero": 5,
+    "titre_fr": "Onze secondes mortelles",
+    "titre_en": "Eleven Deadly Seconds",
+    "vol": "Vol China Airlines 676",
+    "date": "16 février 1998",
+    "appareil": "Airbus A300B4-622R"
+  },
+  {
+    "saison": 24,
+    "numero": 6,
+    "titre_fr": "Des pilotes d'exception",
+    "titre_en": "Fight for Survival",
+    "vol": "Vol Pilgrim Airlines 458",
+    "date": "21 février 1982",
+    "appareil": "De Havilland Canada DHC-6 Twin Otter"
+  },
+  {
+    "saison": 24,
+    "numero": 7,
+    "titre_fr": "Instructions mortelles",
+    "titre_en": "Pitch Battle",
+    "vol": "Vol Colgan Air 9446",
+    "date": "26 août 2003",
+    "appareil": "Beechcraft 1900D"
+  },
+  {
+    "saison": 24,
+    "numero": 8,
+    "titre_fr": "Incendie en cabine",
+    "titre_en": "Under Fire",
+    "vol": "Vol Saudia 163",
+    "date": "19 août 1980",
+    "appareil": "Lockheed L-1011-200 TriStar"
+  },
+  {
+    "saison": 24,
+    "numero": 9,
+    "titre_fr": "Un footballeur disparaît",
+    "titre_en": "Lost Star Footballer",
+    "vol": "Accident de l'avion d'Emiliano Sala",
+    "date": "21 janvier 2019",
+    "appareil": "Piper PA-46 Malibu"
+  },
+  {
+    "saison": 24,
+    "numero": 10,
+    "titre_fr": "Directives fatales",
+    "titre_en": "Deadly Directive",
+    "vol": "Vol Ethiopian Airlines 302",
+    "date": "10 mars 2019",
+    "appareil": "Boeing 737 Max 8"
+  },
+  {
+    "saison": 25,
+    "numero": 1,
+    "titre_fr": "Amerrissage forcé",
+    "titre_en": "Pacific Ditching",
+    "vol": "Vol Transair 810",
+    "date": "2 juillet 2021",
+    "appareil": "Boeing 737-200C"
+  },
+  {
+    "saison": 25,
+    "numero": 2,
+    "titre_fr": "Panne de carburant",
+    "titre_en": "Running on Empty",
+    "vol": "Vol Air Tahoma 185",
+    "date": "13 août 2004",
+    "appareil": "Convair 580"
+  },
+  {
+    "saison": 25,
+    "numero": 3,
+    "titre_fr": "Drame en mer de Java",
+    "titre_en": "Power Struggle",
+    "vol": "Vol Sriwijaya Air 182",
+    "date": "9 janvier 2021",
+    "appareil": "Boeing 737-500"
+  },
+  {
+    "saison": 25,
+    "numero": 4,
+    "titre_fr": "Une manœuvre impossible",
+    "titre_en": "Second Thoughts",
+    "vol": "Vol Luxair 9642",
+    "date": "6 novembre 2002",
+    "appareil": "Fokker F50"
+  },
+  {
+    "saison": 25,
+    "numero": 5,
+    "titre_fr": "Amerrissage en mer du Nord",
+    "titre_en": "Powerless Plunge",
+    "vol": "Vol Loganair 670A",
+    "date": "27 février 2001",
+    "appareil": "Short 360-100"
+  },
+  {
+    "saison": 25,
+    "numero": 6,
+    "titre_fr": "Chaos en cabine",
+    "titre_en": "Cabin Chaos",
+    "vol": "Vol China Eastern Airlines 583",
+    "date": "6 avril 1993",
+    "appareil": "McDonnell Douglas MD-11"
+  },
+  {
+    "saison": 25,
+    "numero": 7,
+    "titre_fr": "Ascension fatale",
+    "titre_en": "Deadly Climb",
+    "vol": "Vol Midwest Express Airlines 105",
+    "date": "6 septembre 1985",
+    "appareil": "Douglas DC-9-14"
+  },
+  {
+    "saison": 25,
+    "numero": 8,
+    "titre_fr": "Tragique manque de communication",
+    "titre_en": "Firebomber Down",
+    "vol": "Accident d'un Lockheed C-130 Hercules de Coulson Aviation",
+    "date": "23 janvier 2020",
+    "appareil": "Lockheed EC-130Q Hercules"
+  },
+  {
+    "saison": 25,
+    "numero": 9,
+    "titre_fr": "Collision catastrophe",
+    "titre_en": "Collision Catastrophe",
+    "vol": "Collision aérienne d'Überlingen (Vol Bashkirian Airlines 2937 et vol DHL 611)",
+    "date": "1 juillet 2002",
+    "appareil": "Tupolev Tu-154M / Boeing 757-200PF"
+  },
+  {
+    "saison": 25,
+    "numero": 10,
+    "titre_fr": "Test fatal",
+    "titre_en": "Fatal Test Flight",
+    "vol": "Vol Airborne Express 827",
+    "date": "22 décembre 1996",
+    "appareil": "Douglas DC-8-63F"
+  },
+  {
+    "saison": 25,
+    "numero": 11,
+    "titre_fr": "Pris au piège / Sans issue",
+    "titre_en": "No Exit",
+    "vol": "Collision de l'aéroport de Los Angeles (Vol USAir 1493 et vol SkyWest Airlines 5569)",
+    "date": "1 février 1991",
+    "appareil": "Boeing 737-300 / Fairchild Metroliner III"
+  },
+  {
+    "saison": 26,
+    "numero": 1,
+    "titre_fr": "Vol fatal à Aspen",
+    "titre_en": "Deadly Charter",
+    "vol": "Accident d'un Gulfstream III d'Avjet à Aspen",
+    "date": "29 mars 2001",
+    "appareil": "Gulfstream III"
+  },
+  {
+    "saison": 26,
+    "numero": 2,
+    "titre_fr": "Crash en mer du Nord",
+    "titre_en": "Norwegian Nightmare",
+    "vol": "Vol Widerøe 839",
+    "date": "12 avril 1990",
+    "appareil": "De Havilland Canada DHC-6 Twin Otter"
+  },
+  {
+    "saison": 26,
+    "numero": 3,
+    "titre_fr": "Tempête fatale à Düsseldorf",
+    "titre_en": "A Perfect Storm",
+    "vol": "Vol Nürnberger Flugdienst 108",
+    "date": "8 février 1988",
+    "appareil": "Swearingen SA-227AC Metroliner III"
+  },
+  {
+    "saison": 26,
+    "numero": 4,
+    "titre_fr": "Atterrissage d'urgence",
+    "titre_en": "Crash Landing",
+    "vol": "Vol Eagle Airways 2300",
+    "date": "18 juin 2007",
+    "appareil": "Beechcraft 1900D"
+  },
+  {
+    "saison": 26,
+    "numero": 5,
+    "titre_fr": "Catastrophe au Pakistan",
+    "titre_en": "Peril Over Pakistan",
+    "vol": "Vol Airblue 202",
+    "date": "28 juillet 2010",
+    "appareil": "Airbus A321-200"
+  },
+  {
+    "saison": 26,
+    "numero": 6,
+    "titre_fr": "Vol Aeroperu 603",
+    "titre_en": "Deadly Cover Up",
+    "vol": "Vol AeroPerú 603",
+    "date": "2 octobre 1996",
+    "appareil": "Boeing 757-200"
+  },
+  {
+    "saison": 26,
+    "numero": 7,
+    "titre_fr": "Le miraculé du Sahara",
+    "titre_en": "Divided In Crisis",
+    "vol": "Vol Air Algérie 6289",
+    "date": "6 mars 2003",
+    "appareil": "Boeing 737-200"
+  },
+  {
+    "saison": 26,
+    "numero": 8,
+    "titre_fr": "Une question de secondes",
+    "titre_en": "Moments from Touchdown",
+    "vol": "Vol Yeti Airlines 691",
+    "date": "15 janvier 2023",
+    "appareil": "ATR 72-500"
+  },
+  {
+    "saison": 26,
+    "numero": 9,
+    "titre_fr": "En pleine mousson",
+    "titre_en": "Monsoon Approach",
+    "vol": "Vol Air India Express 1344",
+    "date": "7 août 2020",
+    "appareil": "Boeing 737-800"
+  },
+  {
+    "saison": 26,
+    "numero": 10,
+    "titre_fr": "Sans commune mesure",
+    "titre_en": "Mixed Measures",
+    "vol": "Vol Korean Air Cargo 6316",
+    "date": "15 avril 1999",
+    "appareil": "McDonnell Douglas MD-11F"
+  }
+]
