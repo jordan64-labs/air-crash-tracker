@@ -125,6 +125,29 @@
     return haystack.includes(q);
   }
 
+  async function openInAppChooser(query, fallbackUrl) {
+    if (typeof navigator.share === "function") {
+      try {
+        await navigator.share({ text: query });
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") {
+          return;
+        }
+      }
+    }
+
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(query);
+        showToast("Recherche copiée dans le presse-papiers.");
+      } catch {
+        // Ignore clipboard errors and fall back to opening web search
+      }
+    }
+    window.open(fallbackUrl, "_blank", "noopener,noreferrer");
+  }
+
   function buildWatchLinks(ep) {
     const title = cleanTitleForSearch(ep.titre_fr);
     const vol = cleanFieldForSearch(ep.vol);
@@ -132,8 +155,9 @@
     const queryBase = ["Air Crash", title, vol, appareil].filter(Boolean).join(" ");
     const vfQuery = `${queryBase} VF`;
     const rmcQuery = queryBase;
+    const ytHref = `https://www.youtube.com/results?search_query=${encodeURIComponent(vfQuery)}`;
 
-    const links = [
+    const items = [
       {
         label: "Dailymotion (VF)",
         className: "watch-link watch-link--dm",
@@ -142,7 +166,13 @@
       {
         label: "YouTube (VF)",
         className: "watch-link watch-link--yt",
-        href: `https://www.youtube.com/results?search_query=${encodeURIComponent(vfQuery)}`
+        href: ytHref
+      },
+      {
+        label: "WizeStream",
+        className: "watch-link watch-link--ws",
+        title: "Ouvrir la recherche dans WizeStream ou une autre application",
+        onClick: () => openInAppChooser(vfQuery, ytHref)
       },
       {
         label: "RMC+",
@@ -153,14 +183,24 @@
 
     const wrap = document.createElement("div");
     wrap.className = "ep-links";
-    for (const item of links) {
-      const a = document.createElement("a");
-      a.className = item.className;
-      a.href = item.href;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.textContent = item.label;
-      wrap.appendChild(a);
+    for (const item of items) {
+      if (item.onClick) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = item.className;
+        if (item.title) btn.title = item.title;
+        btn.textContent = item.label;
+        btn.addEventListener("click", item.onClick);
+        wrap.appendChild(btn);
+      } else {
+        const a = document.createElement("a");
+        a.className = item.className;
+        a.href = item.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = item.label;
+        wrap.appendChild(a);
+      }
     }
     return wrap;
   }

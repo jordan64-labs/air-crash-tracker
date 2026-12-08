@@ -497,12 +497,15 @@ body {
   gap: 0.3rem;
   padding: 0.3rem 0.65rem;
   border-radius: 8px;
+  font-family: inherit;
   font-size: 0.76rem;
   font-weight: 600;
+  line-height: inherit;
   text-decoration: none;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
   color: var(--text);
+  cursor: pointer;
   transition: border-color 0.15s ease, transform 0.1s ease;
 }
 
@@ -518,6 +521,10 @@ body {
 
 .watch-link--yt {
   border-color: rgba(255, 68, 68, 0.35);
+}
+
+.watch-link--ws {
+  border-color: rgba(168, 85, 247, 0.45);
 }
 
 .watch-link--rmc {

@@ -8,7 +8,7 @@ Application web progressive (PWA) mobile-first pour suivre l'avancement des épi
 - **Recherche instantanée** : insensible aux accents et à la casse (titre FR/QC/EN, numéro de vol, type d'appareil, code `SxxExx`).
 - **Filtres** : `Tous`, `À voir`, `Vus`.
 - **Accordéons par saison** : bouton `Tout cocher` / `Tout décocher` par saison.
-- **Liens de recherche directe** : Dailymotion (VF), YouTube (VF) et RMC+.
+- **Liens de recherche directe** : Dailymotion (VF), YouTube (VF), WizeStream (sélecteur d'application mobile) et RMC+.
 - **Sauvegarde locale & portabilité** : persistance `localStorage` + Export / Import JSON.
 - **Thème sombre par défaut** avec bascule clair/sombre.
 - **Mode hors-ligne** via Service Worker (`sw.js`).
