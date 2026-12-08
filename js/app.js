@@ -55,6 +55,15 @@
     return (titreFr || "")
       .split(" / ")[0]
       .replace(/\s*\((FR|QC)\)\s*/gi, " ")
+      .replace(/\//g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function cleanFieldForSearch(value) {
+    return (value || "")
+      .replace(/\s*\(en\)\s*/gi, " ")
+      .replace(/\//g, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -117,9 +126,12 @@
   }
 
   function buildWatchLinks(ep) {
-    const queryBase = cleanTitleForSearch(ep.titre_fr);
-    const vfQuery = `Air Crash ${queryBase} VF`;
-    const rmcQuery = `Air Crash ${queryBase}`;
+    const title = cleanTitleForSearch(ep.titre_fr);
+    const vol = cleanFieldForSearch(ep.vol);
+    const appareil = cleanFieldForSearch(ep.appareil);
+    const queryBase = ["Air Crash", title, vol, appareil].filter(Boolean).join(" ");
+    const vfQuery = `${queryBase} VF`;
+    const rmcQuery = queryBase;
 
     const links = [
       {

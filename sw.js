@@ -1,4 +1,4 @@
-const CACHE_NAME = "air-crash-tracker-v1";
+const CACHE_NAME = "air-crash-tracker-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
