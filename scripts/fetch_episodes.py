@@ -10,13 +10,17 @@ import requests
 from bs4 import BeautifulSoup, Tag
 
 WIKIPEDIA_API_URL = "https://fr.wikipedia.org/w/api.php"
-USER_AGENT = "AirCrashTracker/1.0 (https://github.com/local/air-crash-tracker)"
+USER_AGENT = "AirCrashTracker/1.0 (https://github.com/jordan64-labs/air-crash-tracker)"
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "episodes.json"
 
 
 def clean_text(text: str) -> str:
-    """Normalize whitespace and non-breaking spaces."""
+    """Normalize whitespace, non-breaking spaces, and Wikipedia formatting artifacts."""
     text = text.replace("\xa0", " ").replace("\u202f", " ")
+    text = re.sub(r"\s*\((?:en|de|es|it|ru)\)\s*", " ", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s+([,.;])", r"\1", text)
+    text = re.sub(r"\(\s+", "(", text)
+    text = re.sub(r"\s+\)", ")", text)
     text = re.sub(r"\s+", " ", text)
     return text.strip()
 
@@ -49,7 +53,11 @@ def parse_titles(cell: Tag) -> tuple[str, str]:
         p.insert_after("\n")
 
     raw_lines = cell_copy.get_text().splitlines()
-    fr_parts = [clean_text(line) for line in raw_lines if clean_text(line)]
+    fr_parts = []
+    for line in raw_lines:
+        part = clean_text(line).strip("/ ").strip()
+        if part:
+            fr_parts.append(part)
     titre_fr = " / ".join(fr_parts)
 
     # Fallback if English title wasn't in <i> tags
@@ -57,7 +65,7 @@ def parse_titles(cell: Tag) -> tuple[str, str]:
         match = re.search(r"\(([^()]+)\)\s*$", titre_fr)
         if match and match.group(1).upper() not in {"FR", "QC"}:
             titre_en = match.group(1).strip()
-            titre_fr = titre_fr[: match.start()].strip()
+            titre_fr = titre_fr[: match.start()].strip("/ ").strip()
 
     return titre_fr, titre_en
 

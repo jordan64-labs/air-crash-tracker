@@ -61,7 +61,7 @@
           type="search"
           id="search-input"
           class="search-input"
-          placeholder="Titre (FR/QC/EN), vol ou appareil..."
+          placeholder="Titre (FR/QC/EN), vol, appareil ou année..."
           autocomplete="off"
           aria-label="Rechercher un épisode"
         >
@@ -76,9 +76,9 @@
 
       <div class="toolbar-row">
         <div class="filter-group" role="group" aria-label="Filtrer les épisodes">
-          <button type="button" class="filter-btn active" data-filter="all">Tous</button>
-          <button type="button" class="filter-btn" data-filter="unwatched">À voir</button>
-          <button type="button" class="filter-btn" data-filter="watched">Vus</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="false">Tous</button>
+          <button type="button" class="filter-btn active" data-filter="unwatched" aria-pressed="true">À voir</button>
+          <button type="button" class="filter-btn" data-filter="watched" aria-pressed="false">Vus</button>
         </div>
 
         <div class="backup-group">

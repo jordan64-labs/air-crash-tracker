@@ -184,7 +184,7 @@
     "numero": 9,
     "titre_fr": "Le train fou (FR) / Déraillement explosif (QC)",
     "titre_en": "Runaway Train / Unstoppable Train",
-    "vol": "Catastrophe ferroviaire de San Bernardino (en)",
+    "vol": "Catastrophe ferroviaire de San Bernardino",
     "date": "12 mai 1989",
     "appareil": "Locomotive EMD SD40T-2 en tête."
   },
@@ -211,7 +211,7 @@
     "numero": 12,
     "titre_fr": "Deux trains, une voie : l'issue fatale (FR) / Collision frontale (QC)",
     "titre_en": "Head-On Collision / Train Collision / Impact on the Rails",
-    "vol": "Collision ferroviaire de Hinton (en)",
+    "vol": "Collision ferroviaire de Hinton",
     "date": "8 février 1986",
     "appareil": "Locomotive EMD FP7 en tête. Locomotive EMD GP38-2W en tête."
   },
@@ -803,7 +803,7 @@
   {
     "saison": 12,
     "numero": 10,
-    "titre_fr": "Crash présidentiel / Mort d'un président /",
+    "titre_fr": "Crash présidentiel / Mort d'un président",
     "titre_en": "Death of the President",
     "vol": "Accident de l'avion présidentiel polonais à Smolensk (Vol 101 de l'armée de l'air polonaise)",
     "date": "10 avril 2010",
@@ -1140,7 +1140,7 @@
     "titre_en": "Disaster at Tenerife",
     "vol": "Collision de l'aéroport de Tenerife (Vol KLM 4805 et vol Pan Am 1736)",
     "date": "27 mars 1977",
-    "appareil": "Boeing 747-200 , Boeing 747-100"
+    "appareil": "Boeing 747-200, Boeing 747-100"
   },
   {
     "saison": 16,
@@ -1352,7 +1352,7 @@
   {
     "saison": 18,
     "numero": 7,
-    "titre_fr": "Chute libre /",
+    "titre_fr": "Chute libre",
     "titre_en": "Free Fall",
     "vol": "Vol Qantas 72",
     "date": "7 octobre 2008",
@@ -1401,7 +1401,7 @@
     "titre_en": "Death Race",
     "vol": "Accident de la course aérienne de Reno",
     "date": "16 septembre 2011",
-    "appareil": "North American P-51 Mustang ( The Galloping Ghost )"
+    "appareil": "North American P-51 Mustang (The Galloping Ghost)"
   },
   {
     "saison": 19,
@@ -1509,7 +1509,7 @@
     "titre_en": "Taxiway Turmoil",
     "vol": "Collision de l'aéroport de Détroit (Vol Northwest Airlines 1482 et vol Northwest Airlines 299)",
     "date": "3 décembre 1990",
-    "appareil": "Boeing 727-200 Adv , Douglas DC-9-14"
+    "appareil": "Boeing 727-200 Adv, Douglas DC-9-14"
   },
   {
     "saison": 20,

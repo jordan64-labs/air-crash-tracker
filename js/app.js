@@ -1,12 +1,15 @@
 (() => {
   const STORAGE_WATCHED = "air_crash_watched_v1";
   const STORAGE_THEME = "air_crash_theme_v1";
+  const OPENTUBEX_PACKAGE = "org.opentubex.app";
+  const IS_ANDROID = /Android/i.test(navigator.userAgent);
 
   let episodes = [];
+  let seasonsMap = new Map();
   let watchedSet = new Set();
-  let currentFilter = "all";
+  let currentFilter = "unwatched";
   let searchQuery = "";
-  const openSeasons = new Set([1]);
+  const openSeasons = new Set();
 
   const els = {
     themeToggle: document.getElementById("theme-toggle"),
@@ -27,13 +30,48 @@
 
   let toastTimer = null;
 
-  function showToast(message) {
-    els.toast.textContent = message;
+  function hideToast() {
+    clearTimeout(toastTimer);
+    els.toast.classList.remove("visible");
+  }
+
+  function showToast(message, action = null) {
+    els.toast.textContent = "";
+    const textSpan = document.createElement("span");
+    textSpan.textContent = message;
+    els.toast.appendChild(textSpan);
+
+    if (action && typeof action.onClick === "function") {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "toast-action";
+      btn.textContent = action.label;
+      btn.addEventListener("click", () => {
+        hideToast();
+        action.onClick();
+      });
+      els.toast.appendChild(btn);
+    }
+
     els.toast.classList.add("visible");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      els.toast.classList.remove("visible");
-    }, 2600);
+    toastTimer = setTimeout(hideToast, action ? 4200 : 2600);
+  }
+
+  function safeGetStorage(key) {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  }
+
+  function safeSetStorage(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch {
+      // Ignore storage errors (private mode / quota exceeded)
+    }
   }
 
   function normalizeText(value) {
@@ -70,7 +108,7 @@
 
   function loadWatched() {
     try {
-      const raw = localStorage.getItem(STORAGE_WATCHED);
+      const raw = safeGetStorage(STORAGE_WATCHED);
       if (!raw) return new Set();
       const parsed = JSON.parse(raw);
       return Array.isArray(parsed) ? new Set(parsed) : new Set();
@@ -80,7 +118,7 @@
   }
 
   function saveWatched() {
-    localStorage.setItem(STORAGE_WATCHED, JSON.stringify([...watchedSet]));
+    safeSetStorage(STORAGE_WATCHED, JSON.stringify([...watchedSet]));
   }
 
   function applyTheme(theme) {
@@ -88,12 +126,36 @@
     document.documentElement.setAttribute("data-theme", isLight ? "light" : "dark");
     els.themeToggle.querySelector(".theme-icon").textContent = isLight ? "🌙" : "☀️";
     els.metaThemeColor.setAttribute("content", isLight ? "#f1f5f9" : "#0b1120");
-    localStorage.setItem(STORAGE_THEME, isLight ? "light" : "dark");
+    safeSetStorage(STORAGE_THEME, isLight ? "light" : "dark");
   }
 
   function initTheme() {
-    const saved = localStorage.getItem(STORAGE_THEME) || "dark";
+    const saved = safeGetStorage(STORAGE_THEME) || "dark";
     applyTheme(saved);
+  }
+
+  function groupEpisodesBySeason(list) {
+    const grouped = new Map();
+    for (const ep of list) {
+      if (!grouped.has(ep.saison)) grouped.set(ep.saison, []);
+      grouped.get(ep.saison).push(ep);
+    }
+    return grouped;
+  }
+
+  function selectInitialOpenSeason() {
+    openSeasons.clear();
+    for (const [seasonNum, seasonEps] of seasonsMap.entries()) {
+      const hasUnwatched = seasonEps.some((ep) => !watchedSet.has(getEpisodeId(ep)));
+      if (hasUnwatched) {
+        openSeasons.add(seasonNum);
+        return;
+      }
+    }
+    const firstSeason = seasonsMap.keys().next().value;
+    if (firstSeason !== undefined) {
+      openSeasons.add(firstSeason);
+    }
   }
 
   function updateGlobalProgress() {
@@ -120,87 +182,72 @@
     if (!searchQuery) return true;
     const q = normalizeText(searchQuery);
     const haystack = normalizeText(
-      `${id} ${ep.titre_fr} ${ep.titre_en} ${ep.vol} ${ep.appareil}`
+      `${id} ${ep.titre_fr} ${ep.titre_en} ${ep.vol} ${ep.appareil} ${ep.date}`
     );
     return haystack.includes(q);
   }
 
-  async function openInAppChooser(query, fallbackUrl) {
-    if (typeof navigator.share === "function") {
-      try {
-        await navigator.share({ text: query });
-        return;
-      } catch (err) {
-        if (err && err.name === "AbortError") {
-          return;
-        }
-      }
+  function buildOpenTubeXUrl(vfQuery, ytHref) {
+    if (IS_ANDROID) {
+      return (
+        `intent://www.youtube.com/results?search_query=${encodeURIComponent(vfQuery)}` +
+        `#Intent;scheme=https;action=android.intent.action.VIEW;` +
+        `package=${OPENTUBEX_PACKAGE};` +
+        `S.browser_fallback_url=${encodeURIComponent(ytHref)};end`
+      );
     }
-
-    if (navigator.clipboard?.writeText) {
-      try {
-        await navigator.clipboard.writeText(query);
-        showToast("Recherche copiée dans le presse-papiers.");
-      } catch {
-        // Ignore clipboard errors and fall back to opening web search
-      }
-    }
-    window.open(fallbackUrl, "_blank", "noopener,noreferrer");
+    return `opentubex://${ytHref}`;
   }
 
   function buildWatchLinks(ep) {
     const title = cleanTitleForSearch(ep.titre_fr);
     const vol = cleanFieldForSearch(ep.vol);
     const appareil = cleanFieldForSearch(ep.appareil);
-    const queryBase = ["Air Crash", title, vol, appareil].filter(Boolean).join(" ");
-    const vfQuery = `${queryBase} VF`;
-    const rmcQuery = queryBase;
+    const parts = ["Air Crash", title];
+    if (vol && !normalizeText(title).includes(normalizeText(vol))) {
+      parts.push(vol);
+    }
+    if (appareil) {
+      parts.push(appareil);
+    }
+    const vfQuery = `${parts.filter(Boolean).join(" ")} VF`;
     const ytHref = `https://www.youtube.com/results?search_query=${encodeURIComponent(vfQuery)}`;
 
     const items = [
       {
         label: "Dailymotion (VF)",
         className: "watch-link watch-link--dm",
-        href: `https://www.dailymotion.com/search/${encodeURIComponent(vfQuery)}`
+        href: `https://www.dailymotion.com/search/${encodeURIComponent(vfQuery)}`,
+        external: true
       },
       {
         label: "YouTube (VF)",
         className: "watch-link watch-link--yt",
-        href: ytHref
+        href: ytHref,
+        external: true
       },
       {
-        label: "WizeStream",
-        className: "watch-link watch-link--ws",
-        title: "Ouvrir la recherche dans WizeStream ou une autre application",
-        onClick: () => openInAppChooser(vfQuery, ytHref)
-      },
-      {
-        label: "RMC+",
-        className: "watch-link watch-link--rmc",
-        href: `https://www.rmcbfmplay.com/recherche?q=${encodeURIComponent(rmcQuery)}`
+        label: "OpenTubeX",
+        className: "watch-link watch-link--otx",
+        href: buildOpenTubeXUrl(vfQuery, ytHref),
+        title: "Ouvrir la recherche YouTube directement dans OpenTubeX",
+        external: false
       }
     ];
 
     const wrap = document.createElement("div");
     wrap.className = "ep-links";
     for (const item of items) {
-      if (item.onClick) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = item.className;
-        if (item.title) btn.title = item.title;
-        btn.textContent = item.label;
-        btn.addEventListener("click", item.onClick);
-        wrap.appendChild(btn);
-      } else {
-        const a = document.createElement("a");
-        a.className = item.className;
-        a.href = item.href;
+      const a = document.createElement("a");
+      a.className = item.className;
+      a.href = item.href;
+      if (item.title) a.title = item.title;
+      if (item.external) {
         a.target = "_blank";
         a.rel = "noopener noreferrer";
-        a.textContent = item.label;
-        wrap.appendChild(a);
       }
+      a.textContent = item.label;
+      wrap.appendChild(a);
     }
     return wrap;
   }
@@ -222,7 +269,8 @@
     cb.checked = isWatched;
     cb.setAttribute("aria-label", `Marquer ${id} ${ep.titre_fr} comme vu`);
     cb.addEventListener("change", () => {
-      if (cb.checked) {
+      const markedWatched = cb.checked;
+      if (markedWatched) {
         watchedSet.add(id);
       } else {
         watchedSet.delete(id);
@@ -230,6 +278,19 @@
       saveWatched();
       updateGlobalProgress();
       renderSeasons();
+
+      if (currentFilter === "unwatched" && markedWatched) {
+        showToast(`${id} marqué comme vu`, {
+          label: "Annuler",
+          onClick: () => {
+            watchedSet.delete(id);
+            openSeasons.add(ep.saison);
+            saveWatched();
+            updateGlobalProgress();
+            renderSeasons();
+          }
+        });
+      }
     });
     cbWrap.appendChild(cb);
 
@@ -269,17 +330,24 @@
     return row;
   }
 
-  function renderSeasons() {
-    const grouped = new Map();
-    for (const ep of episodes) {
-      if (!grouped.has(ep.saison)) grouped.set(ep.saison, []);
-      grouped.get(ep.saison).push(ep);
+  function getEmptyMessage() {
+    if (searchQuery) {
+      return "Aucun épisode ne correspond à votre recherche.";
     }
+    if (currentFilter === "unwatched") {
+      return "Tous les épisodes ont été vus !";
+    }
+    if (currentFilter === "watched") {
+      return "Aucun épisode marqué comme vu pour le moment.";
+    }
+    return "Aucun épisode à afficher.";
+  }
 
+  function renderSeasons() {
     const frag = document.createDocumentFragment();
     let visibleSeasons = 0;
 
-    for (const [seasonNum, seasonEps] of grouped.entries()) {
+    for (const [seasonNum, seasonEps] of seasonsMap.entries()) {
       const filteredEps = seasonEps.filter(matchesFilters);
       if (filteredEps.length === 0) continue;
       visibleSeasons++;
@@ -295,15 +363,15 @@
 
       const header = document.createElement("div");
       header.className = "season-header";
-      header.setAttribute("role", "button");
-      header.setAttribute("tabindex", "0");
-      header.setAttribute("aria-expanded", String(isOpen));
 
-      const left = document.createElement("div");
-      left.className = "season-header-left";
+      const triggerBtn = document.createElement("button");
+      triggerBtn.type = "button";
+      triggerBtn.className = "season-header-btn";
+      triggerBtn.setAttribute("aria-expanded", String(isOpen));
 
       const chevron = document.createElement("span");
       chevron.className = "season-chevron";
+      chevron.setAttribute("aria-hidden", "true");
       chevron.textContent = "▶";
 
       const title = document.createElement("h2");
@@ -314,14 +382,25 @@
       badge.className = `season-badge${allSeasonWatched ? " complete" : ""}`;
       badge.textContent = `${watchedInSeason} / ${seasonEps.length} vus`;
 
-      left.append(chevron, title, badge);
+      triggerBtn.append(chevron, title, badge);
+      triggerBtn.addEventListener("click", () => {
+        if (openSeasons.has(seasonNum)) {
+          openSeasons.delete(seasonNum);
+        } else {
+          openSeasons.add(seasonNum);
+        }
+        renderSeasons();
+      });
 
       const toggleAllBtn = document.createElement("button");
       toggleAllBtn.type = "button";
       toggleAllBtn.className = "season-toggle-all";
       toggleAllBtn.textContent = allSeasonWatched ? "Tout décocher" : "Tout cocher";
-      toggleAllBtn.addEventListener("click", (e) => {
-        e.stopPropagation();
+      toggleAllBtn.addEventListener("click", () => {
+        const previousState = seasonEps.map((ep) => {
+          const id = getEpisodeId(ep);
+          return [id, watchedSet.has(id)];
+        });
         for (const ep of seasonEps) {
           const id = getEpisodeId(ep);
           if (allSeasonWatched) {
@@ -333,26 +412,25 @@
         saveWatched();
         updateGlobalProgress();
         renderSeasons();
+
+        if (!allSeasonWatched && currentFilter === "unwatched") {
+          showToast(`Saison ${seasonNum} marquée comme vue`, {
+            label: "Annuler",
+            onClick: () => {
+              for (const [id, wasWatched] of previousState) {
+                if (wasWatched) watchedSet.add(id);
+                else watchedSet.delete(id);
+              }
+              openSeasons.add(seasonNum);
+              saveWatched();
+              updateGlobalProgress();
+              renderSeasons();
+            }
+          });
+        }
       });
 
-      const toggleAccordion = () => {
-        if (openSeasons.has(seasonNum)) {
-          openSeasons.delete(seasonNum);
-        } else {
-          openSeasons.add(seasonNum);
-        }
-        renderSeasons();
-      };
-
-      header.addEventListener("click", toggleAccordion);
-      header.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          toggleAccordion();
-        }
-      });
-
-      header.append(left, toggleAllBtn);
+      header.append(triggerBtn, toggleAllBtn);
 
       const body = document.createElement("div");
       body.className = "season-body";
@@ -368,7 +446,7 @@
     if (visibleSeasons === 0) {
       const empty = document.createElement("p");
       empty.className = "status-message";
-      empty.textContent = "Aucun épisode ne correspond à votre recherche ou filtre.";
+      empty.textContent = getEmptyMessage();
       els.seasonsContainer.appendChild(empty);
     } else {
       els.seasonsContainer.appendChild(frag);
@@ -393,7 +471,7 @@
     document.body.appendChild(a);
     a.click();
     a.remove();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
     showToast(`Exporté (${watchedSet.size} épisodes vus).`);
   }
 
@@ -408,8 +486,13 @@
         }
         const validIds = new Set(episodes.map(getEpisodeId));
         const imported = list.filter((id) => typeof id === "string" && validIds.has(id));
+        if (list.length > 0 && imported.length === 0) {
+          showToast("Erreur : aucun identifiant d'épisode valide trouvé.");
+          return;
+        }
         watchedSet = new Set(imported);
         saveWatched();
+        selectInitialOpenSeason();
         updateGlobalProgress();
         renderSeasons();
         showToast(`Import réussi : ${watchedSet.size} épisodes vus.`);
@@ -418,6 +501,10 @@
       } finally {
         els.importFile.value = "";
       }
+    };
+    reader.onerror = () => {
+      els.importFile.value = "";
+      showToast("Erreur : impossible de lire le fichier.");
     };
     reader.readAsText(file, "UTF-8");
   }
@@ -445,7 +532,11 @@
     els.filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         currentFilter = btn.dataset.filter;
-        els.filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
+        els.filterBtns.forEach((b) => {
+          const isActive = b === btn;
+          b.classList.toggle("active", isActive);
+          b.setAttribute("aria-pressed", String(isActive));
+        });
         renderSeasons();
       });
     });
@@ -460,6 +551,13 @@
 
   async function registerServiceWorker() {
     if (!("serviceWorker" in navigator)) return;
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
     try {
       await navigator.serviceWorker.register("./sw.js");
     } catch (err) {
@@ -477,6 +575,8 @@
       const res = await fetch("./data/episodes.json");
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       episodes = await res.json();
+      seasonsMap = groupEpisodesBySeason(episodes);
+      selectInitialOpenSeason();
       updateGlobalProgress();
       renderSeasons();
     } catch (err) {
